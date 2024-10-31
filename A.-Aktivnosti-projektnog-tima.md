@@ -78,13 +78,13 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 |  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Jurica Laljak** | **Ivan Kanjuh** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
 |:---:|---|---|---|---|---|---|---|
-| **Upravljanje projektom** |  |  |  |  |  |  |  |
-| **Opis projektnog zadatka** |  |  |  |  |  |  |  |
-| **Funkcionalni zahtjevi** |  |  |  |  |  |  |  |
-| **Opis ostalih zahtjeva** |  |  |  |  |  |  |  |
+| **Upravljanje projektom** |  |  | 15 |  |  |  |  |
+| **Opis projektnog zadatka** |  |  | 1 |  |  |  |  |
+| **Funkcionalni zahtjevi** |  |  | 3 |  |  |  |  |
+| **Opis ostalih zahtjeva** |  |  | 0.5 |  |  |  |  |
 | **Dijagrami obrazaca uporabe** |  |  |  |  |  |  |  |
 | **Sekvencijski dijagrami** |  |  |  |  |  |  |  |
-| **Arhitektura i dizajn sustava** |  |  |  |  |  |  |  |
+| **Arhitektura i dizajn sustava** |  |  | 0.5 |  |  |  |  |
 | **Opis baze podataka** |  |  |  |  |  |  |  |
 | **Implementacija baze podataka** |  |  |  |  |  |  |  |
 | **Implementacija poslužiteljske strane** |  |  |  |  |  |  |  |
@@ -96,7 +96,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Ispitivanje programskog rješenja** |  |  |  |  |  |  |  |
 | **Dijagram razmještaja** |  |  |  |  |  |  |  |
 | **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
-| **Dnevnik sastajanja** |  |  |  |  |  |  |  |
+| **Dnevnik sastajanja** |  |  | 0.5 |  |  |  |  |
 | **Zaključak i budući rad** |  |  |  |  |  |  |  |
 | **Popis literature** |  |  |  |  |  |  |  |
 
