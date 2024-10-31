@@ -22,7 +22,7 @@ Prisutni svi članovi grupe osim Ivana K, Ivana S, Andrije
 - zapisali funkcijske zahtjeve
 
 
-#### 1.  konzultacije (22.10.)
+#### 1.  konzultacije
 
 Datum: 22.10.2024.
 
@@ -74,7 +74,31 @@ Pristuni
 
 # Tablica aktivnosti
 
+U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog tima proveli u izgradnji određenih dijelova sustava.
 
+|  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Jurica Laljak** | **Ivan Kanjuh** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
+|:---:|---|---|---|---|---|---|---|
+| **Upravljanje projektom** |  |  |  |  |  |  |  |
+| **Opis projektnog zadatka** |  |  |  |  |  |  |  |
+| **Funkcionalni zahtjevi** |  |  |  |  |  |  |  |
+| **Opis ostalih zahtjeva** |  |  |  |  |  |  |  |
+| **Dijagrami obrazaca uporabe** |  |  |  |  |  |  |  |
+| **Sekvencijski dijagrami** |  |  |  |  |  |  |  |
+| **Arhitektura i dizajn sustava** |  |  |  |  |  |  |  |
+| **Opis baze podataka** |  |  |  |  |  |  |  |
+| **Implementacija baze podataka** |  |  |  |  |  |  |  |
+| **Implementacija poslužiteljske strane** |  |  |  |  |  |  |  |
+| **Dijagram razreda** |  |  |  |  |  |  |  |
+| **Puštanje u pogon** |  |  |  |  |  |  |  |
+| **Dijagram stanja** |  |  |  |  |  |  |  |
+| **Dijagram aktivnosti** |  |  |  |  |  |  |  |
+| **Dijagram komponenti** |  |  |  |  |  |  |  |
+| **Ispitivanje programskog rješenja** |  |  |  |  |  |  |  |
+| **Dijagram razmještaja** |  |  |  |  |  |  |  |
+| **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
+| **Dnevnik sastajanja** |  |  |  |  |  |  |  |
+| **Zaključak i budući rad** |  |  |  |  |  |  |  |
+| **Popis literature** |  |  |  |  |  |  |  |
 
 # Dijagram pregleda promjena
 
