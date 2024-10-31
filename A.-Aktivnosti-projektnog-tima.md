@@ -1,7 +1,9 @@
 # Dnevnik sastajanja
 
 1. sastanak grupe 
+
 Datum: 19.10.2024.
+
 Prisutni svi članovi grupe
 
 - odabrali ime grupe - "Produktivni momci"
@@ -11,7 +13,9 @@ Prisutni svi članovi grupe
 
 
 2. sastanak grupe
+
 Datum: 21.10.2024.
+
 Prisutni svi članovi grupe osim Ivana K, Ivana S, Andrije
 
 - podijelili uloge
@@ -19,7 +23,9 @@ Prisutni svi članovi grupe osim Ivana K, Ivana S, Andrije
 
 
 1.  konzultacije (22.10.)
+
 Datum: 22.10.2024.
+
 Prisutni svi članovi grupe osim Ivana S
 
 - problem kreiranja događaja
@@ -30,7 +36,9 @@ Prisutni svi članovi grupe osim Ivana S
 
 
 3. sastanak grupe 
+
 Datum: 27.10.2024.
+
 Prisutni svi članovi grupe
 
 - predstavljena i dogovorena prioritizacija funkcijskih i nefunkcijskih zahtjeva. Dodavanje ispitnih slučajeva za svaki zahtjev.
@@ -39,8 +47,11 @@ Prisutni svi članovi grupe
 - odabrano ime aplikacije
 - dogovorena podjela zadaća za idući tjedan
 
+
 2. konzultacije 
+
 Datum: 29.10.2024.
+
 Prisutni svi članovi grupe osim Dine
 
 - pratiti što se predaje za 1., a što za 2. reviziju
@@ -50,8 +61,11 @@ Prisutni svi članovi grupe osim Dine
 - use case dijagrami, preko njih specificiramo funkcionalnost
 - sequence dijagrami, 2-3 kompleksnija procesa
 
+
 4. sastanak grupe
+
 Datum: 
+
 Pristuni
 
 # Plan rada
