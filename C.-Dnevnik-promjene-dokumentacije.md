@@ -1,0 +1,15 @@
+| **Revizija** | **Opis promjene** | **Autori** | **Datum** |
+|---|---|---|---|
+| 0.1 | Zapisani funkcijskih i nefunkcijski zahtjevi | Svi članovi projektnog tima | 21.10.2024. |
+| 0.1.1 | Prerađeni funkcijski i nefunkcijski zahtjevi | Laljak, Barišić, Kanjuh | 22.10.2024. |
+| 0.2 | Implementiran predložak dokumentacije | Laljak | 31.10.2024. |
+| 0.2.1 | Napisan opis projektnog zadatka | Laljak | 31.10.2024. |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
