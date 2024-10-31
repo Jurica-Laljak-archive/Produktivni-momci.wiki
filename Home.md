@@ -2,6 +2,6 @@
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
-### Tim: <TG06.2>
-### Produktivni momci
-### Nastavnik: Vlado Sruk
+#### Tim: <TG06.2>
+#### Produktivni momci
+#### Nastavnik: Vlado Sruk
