@@ -1,6 +1,6 @@
 # Dnevnik sastajanja
 
-1. sastanak grupe 
+#### 1. sastanak grupe 
 
 Datum: 19.10.2024.
 
@@ -12,7 +12,7 @@ Prisutni svi članovi grupe
 - otprilike podijelili uloge
 
 
-2. sastanak grupe
+#### 2. sastanak grupe
 
 Datum: 21.10.2024.
 
@@ -22,7 +22,7 @@ Prisutni svi članovi grupe osim Ivana K, Ivana S, Andrije
 - zapisali funkcijske zahtjeve
 
 
-1.  konzultacije (22.10.)
+#### 1.  konzultacije (22.10.)
 
 Datum: 22.10.2024.
 
@@ -35,7 +35,7 @@ Prisutni svi članovi grupe osim Ivana S
 - prioritetizirat funkcionalnosti
 
 
-3. sastanak grupe 
+#### 3. sastanak grupe 
 
 Datum: 27.10.2024.
 
@@ -48,7 +48,7 @@ Prisutni svi članovi grupe
 - dogovorena podjela zadaća za idući tjedan
 
 
-2. konzultacije 
+#### 2. konzultacije 
 
 Datum: 29.10.2024.
 
@@ -62,7 +62,7 @@ Prisutni svi članovi grupe osim Dine
 - sequence dijagrami, 2-3 kompleksnija procesa
 
 
-4. sastanak grupe
+#### 4. sastanak grupe
 
 Datum: 
 
