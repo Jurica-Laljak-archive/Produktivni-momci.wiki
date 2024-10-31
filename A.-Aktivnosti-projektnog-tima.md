@@ -1,6 +1,58 @@
 # Dnevnik sastajanja
 
+1. sastanak grupe 
+Datum: 19.10.2024.
+Prisutni svi članovi grupe
 
+- odabrali ime grupe - "Produktivni momci"
+- voditelj je napravio GitHub projekt repozitorij i pridružio sve ostale članove
+- dogovorili tehnologije u kojima će se raditi
+- otprilike podijelili uloge
+
+
+2. sastanak grupe
+Datum: 21.10.2024.
+Prisutni svi članovi grupe osim Ivana K, Ivana S, Andrije
+
+- podijelili uloge
+- zapisali funkcijske zahtjeve
+
+
+1.  konzultacije (22.10.)
+Datum: 22.10.2024.
+Prisutni svi članovi grupe osim Ivana S
+
+- problem kreiranja događaja
+- OAuth protokol (nefunkcionalni)
+- parametrizacija (nefunkcionalni)
+- postavljanje oglasa u “koš za smeće” i automatsko brisanje nakon parametriziranog roka
+- prioritetizirat funkcionalnosti
+
+
+3. sastanak grupe 
+Datum: 27.10.2024.
+Prisutni svi članovi grupe
+
+- predstavljena i dogovorena prioritizacija funkcijskih i nefunkcijskih zahtjeva. Dodavanje ispitnih slučajeva za svaki zahtjev.
+- predstavljen prototip autentikacije korisnika
+- predstavljena osnovna shema baze podataka
+- odabrano ime aplikacije
+- dogovorena podjela zadaća za idući tjedan
+
+2. konzultacije 
+Datum: 29.10.2024.
+Prisutni svi članovi grupe osim Dine
+
+- pratiti što se predaje za 1., a što za 2. reviziju
+- problem s private repozitorijem, ne vidi se wiki
+- jezik UML dijagrama: hrvatski (ne miješati s engleskim)
+- u 7. tjednu prezentacija odrađenog (ne prezentiramo dokumentaciju), bilo bi dobro da bude deployano na nekom javnom servisu (neki sitni bodovi idu i za to)
+- use case dijagrami, preko njih specificiramo funkcionalnost
+- sequence dijagrami, 2-3 kompleksnija procesa
+
+4. sastanak grupe
+Datum: 
+Pristuni
 
 # Plan rada
 
