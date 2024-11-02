@@ -82,7 +82,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Opis projektnog zadatka** |  |  | 3 |  |  |  |  |
 | **Funkcionalni zahtjevi** |  |  | 3 |  |  |  |  |
 | **Opis ostalih zahtjeva** |  |  | 0.5 |  |  |  |  |
-| **Dijagrami obrazaca uporabe** |  |  |  |  |  |  |  |
+| **Dijagrami obrazaca uporabe** |  |  | 4 |  |  |  |  |
 | **Sekvencijski dijagrami** |  |  |  |  |  |  |  |
 | **Arhitektura i dizajn sustava** |  |  | 0.5 |  |  |  |  |
 | **Opis baze podataka** |  |  |  |  |  |  |  |
