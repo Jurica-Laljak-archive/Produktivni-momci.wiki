@@ -84,10 +84,10 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Opis ostalih zahtjeva** |  |  | 0.5 | 0.5 |  |  |  |
 | **Dijagrami obrazaca uporabe** |  |  | 4 |  |  |  |  |
 | **Sekvencijski dijagrami** |  |  |  |  |  |  |  |
-| **Arhitektura i dizajn sustava** |  |  | 0.5 | 3 |  |  |  |
+| **Arhitektura i dizajn sustava** |  |  | 0.5 | 5 |  |  |  |
 | **Opis baze podataka** |  |  |  |  |  |  |  |
-| **Implementacija baze podataka** |  |  |  | 4 |  |  |  |
-| **Implementacija poslužiteljske strane** |  | 5 |  |  |  |  |  |
+| **Implementacija baze podataka** |  |  |  | 5 |  |  |  |
+| **Implementacija poslužiteljske strane** |  | 10 |  |  |  |  |  |
 | **Implementacija klijentske strane** |  |  |  |  |  |  |  |
 | **Dijagram razreda** |  |  |  |  |  |  |  |
 | **Puštanje u pogon** |  |  |  |  |  |  |  |
