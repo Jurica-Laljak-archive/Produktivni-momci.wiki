@@ -78,11 +78,11 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 |  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Jurica Laljak** | **Ivan Kanjuh** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
 |:---:|---|---|---|---|---|---|---|
-| **Upravljanje projektom** |  |  | 15 |  |  |  |  |
+| **Upravljanje projektom** |  |  | 16 |  |  |  |  |
 | **Opis projektnog zadatka** |  |  | 3 |  |  |  |  |
 | **Funkcionalni zahtjevi** |  |  | 3 | 1 |  |  |  |
 | **Opis ostalih zahtjeva** |  |  | 0.5 | 0.5 |  |  |  |
-| **Dijagrami obrazaca uporabe** |  |  | 4 |  |  |  |  |
+| **Dijagrami obrazaca uporabe** |  |  | 5.5 |  |  |  |  |
 | **Sekvencijski dijagrami** |  |  |  |  |  |  |  |
 | **Arhitektura i dizajn sustava** |  |  | 0.5 | 5 |  |  |  |
 | **Opis baze podataka** |  |  |  |  |  |  |  |
