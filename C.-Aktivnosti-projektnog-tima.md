@@ -64,13 +64,13 @@ Prisutni svi članovi grupe osim Dine
 
 #### 4. sastanak grupe
 
-Datum: 
+Datum: 4.11.2024.
 
-Pristuni
+Pristuni svi članovi grupe
 
 # Plan rada
 
-
+- 
 
 # Tablica aktivnosti
 
