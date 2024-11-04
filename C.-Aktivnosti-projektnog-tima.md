@@ -68,9 +68,12 @@ Datum: 4.11.2024.
 
 Pristuni svi članovi grupe
 
-# Plan rada
+- članovi tima prezentirali UML dijagrame
+- detaljno raspravili o UML dijagramima i funkcionalnostima - oglasi, grupe, registracija korisnika
+- prezentiran prototip krajnjih sučelja i baze podataka
+- podijeljen rad za 6. tjedan semestra
 
-- 
+# Plan rada
 
 # Tablica aktivnosti
 
@@ -78,7 +81,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 |  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Jurica Laljak** | **Ivan Kanjuh** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
 |:---:|---|---|---|---|---|---|---|
-| **Upravljanje projektom** |  |  | 16 |  |  |  |  |
+| **Upravljanje projektom** |  |  | 18 |  |  |  |  |
 | **Opis projektnog zadatka** |  |  | 3 |  |  |  |  |
 | **Funkcionalni zahtjevi** |  |  | 3 | 1 | 1 |  |  |
 | **Opis ostalih zahtjeva** |  |  | 0.5 | 0.5 |  |  |  |
