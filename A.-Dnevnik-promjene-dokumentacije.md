@@ -4,8 +4,8 @@
 | 0.1.1 | Prerađeni funkcijski i nefunkcijski zahtjevi | Barišić, Laljak, Kanjuh | 22.10.2024. |
 | 0.2 | Implementiran predložak dokumentacije | Laljak | 31.10.2024. |
 | 0.2.1 | Napisan opis projektnog zadatka | Laljak | 31.10.2024. |
-|  |  |  |  |
-|  |  |  |  |
+| 0.2.2 | Dodani dijagrami obrazaca uporabe | Laljak | 3.11.2024. |
+| 0.2.3 | Dodani sekvencijski dijagrami | Maček | 4.11.2024. |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
