@@ -73,6 +73,19 @@ Pristuni svi članovi grupe
 - prezentiran prototip krajnjih sučelja i baze podataka
 - podijeljen rad za 6. tjedan semestra
 
+### 3. konzultacije
+
+Datum: 5.11.2024.
+
+Prisutni Laljak, Stipic
+
+- obrasci uporabe s jednim korakom moraju se izbaciti
+- uklonjena uloga izvođača
+- objekt Događaj uklonjen je iz sustava, te s njime povezane funkcionalnosti
+- razrađen posebni slučaj lanca razmjene
+- dodan obrazac uporabe za dodavanje ulaznica
+- komentirani sekvencijski dijagrami
+
 # Plan rada
 
 # Tablica aktivnosti
