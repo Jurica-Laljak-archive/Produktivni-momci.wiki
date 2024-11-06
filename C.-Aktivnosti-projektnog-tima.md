@@ -96,7 +96,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 |:---:|---|---|---|---|---|---|---|
 | **Upravljanje projektom** |  |  | 18 |  |  |  |  |
 | **Opis projektnog zadatka** |  |  | 3 |  |  |  |  |
-| **Funkcionalni zahtjevi** |  |  | 3 | 1 | 1 |  |  |
+| **Funkcionalni zahtjevi** |  |  | 3 | 1 | 2 |  |  |
 | **Opis ostalih zahtjeva** |  |  | 0.5 | 0.5 |  |  |  |
 | **Dijagrami obrazaca uporabe** |  |  | 5.5 |  |  |  |  |
 | **Sekvencijski dijagrami** |  |  |  |  | 4 |  |  |
@@ -106,7 +106,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Implementacija poslužiteljske strane** |  |  |  | 10 | 0.5 |  |  |
 | **Implementacija klijentske strane** |  |  |  |  |  |  |  |
 | **Dijagram razreda** |  |  |  |  |  |  |  |
-| **Puštanje u pogon** |  |  |  |  |  |  |  |
+| **Puštanje u pogon** |  |  |  |  | 3 |  |  |
 | **Dijagram stanja** |  |  |  |  |  |  |  |
 | **Dijagram aktivnosti** |  |  |  |  |  |  |  |
 | **Dijagram komponenti** |  |  |  |  |  |  |  |
