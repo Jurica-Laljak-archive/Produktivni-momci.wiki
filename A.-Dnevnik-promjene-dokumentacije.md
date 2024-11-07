@@ -7,7 +7,7 @@
 | 0.2.2 | Dodani dijagrami obrazaca uporabe | Laljak | 3.11.2024. |
 | 0.2.3 | Dodani sekvencijski dijagrami | Maček | 4.11.2024. |
 | 0.2.4 | Dijagrami obrazaca uporabe ažurirani | Laljak | 6.11.2024. |
-|  |  |  |  |
+| 0.2.5 | Popravljeni sekvencijski dijagrami i dodani opisi | Maček | 7.11.2024. |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
