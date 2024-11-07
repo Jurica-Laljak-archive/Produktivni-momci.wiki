@@ -117,7 +117,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Dnevnik sastajanja** |  |  | 0.5 |  |  |  |  |
 | **Zaključak i budući rad** |  |  |  |  |  |  |  |
 | **Popis literature** |  |  | 0.1 |  |  |  |  |
-| **Istraživanje tehnologija** |  |  | 0.5 |  |  |  | 10 |
+| **Istraživanje tehnologija** |  |  | 0.5 | 20 |  |  | 10 |
 
 # Dijagram pregleda promjena
 
