@@ -73,7 +73,7 @@ Pristuni svi članovi grupe
 - prezentiran prototip krajnjih sučelja i baze podataka
 - podijeljen rad za 6. tjedan semestra
 
-### 3. konzultacije
+#### 3. konzultacije
 
 Datum: 5.11.2024.
 
