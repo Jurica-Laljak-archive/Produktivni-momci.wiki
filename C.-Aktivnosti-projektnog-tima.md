@@ -99,7 +99,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Funkcionalni zahtjevi** |  |  | 3 | 1 | 2 |  | 1 |
 | **Opis ostalih zahtjeva** |  |  | 0.5 | 0.5 |  |  |  |
 | **Dijagrami obrazaca uporabe** |  |  | 7 |  |  |  | 2 |
-| **Opis obrazaca uporabe** | | | 1.5 | | | |1 |
+| **Opis obrazaca uporabe** | | | 3.5 | | | |1 |
 | **Sekvencijski dijagrami** |  |  |  |  | 4 |  |  |
 | **Arhitektura i dizajn sustava** |  |  | 0.5 | 5 | 0.5 |  | 0,5 |
 | **Opis baze podataka** |  |  |  |  |  |  |  |
@@ -117,7 +117,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Dnevnik sastajanja** |  |  | 0.5 |  |  |  | 1 |
 | **Zaključak i budući rad** |  |  |  |  |  |  | 2 |
 | **Popis literature** |  |  | 0.1 |  |  |  |  |
-| **Istraživanje tehnologija** |  |  | 0.5 | 25 |  |  | 20 |
+| **Istraživanje tehnologija** |  |  | 1.5 | 25 |  |  | 20 |
 
 # Dijagram pregleda promjena
 
