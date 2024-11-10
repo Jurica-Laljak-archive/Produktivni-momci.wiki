@@ -90,7 +90,7 @@ Prisutni Laljak, Stipic
 
 Datum 10.11.2024.
 
-Pristuni
+Pristuni svi članovi Stipic
 
 - 
 
