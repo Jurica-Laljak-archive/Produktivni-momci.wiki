@@ -88,11 +88,22 @@ Prisutni Laljak, Stipic
 
 #### 5. sastanak grupe
 
-Datum 10.11.2024.
+Datum: 10.11.2024.
 
-Pristuni svi članovi Stipic
+Pristuni svi članovi osim Stipic
 
-- 
+- predstavljena v1.0 aplikacije
+- dogovoreni detalji vezani uz prezentaciju inicijalne verzije aplikacije
+- komentirana rješenja i problemi vezani uz dokumentaciju
+- dogovoren plan za 7. tjedan nastave i termin idućeg sastanka
+
+#### 4. konzultacije
+
+Datum: 12.11.2024.
+
+Prisutni svi članovi
+
+- predstavljena inicijalna verzija aplikacija pred dionicima
 
 # Plan rada
 
