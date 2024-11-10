@@ -86,6 +86,14 @@ Prisutni Laljak, Stipic
 - dodan obrazac uporabe za dodavanje ulaznica
 - komentirani sekvencijski dijagrami
 
+#### 5. sastanak grupe
+
+Datum 10.11.2024.
+
+Pristuni
+
+- 
+
 # Plan rada
 
 # Tablica aktivnosti
@@ -94,7 +102,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 |  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Jurica Laljak** | **Ivan Kanjuh** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
 |:---:|---|---|---|---|---|---|---|
-| **Upravljanje projektom** |  |  | 19 |  |  |  |  |
+| **Upravljanje projektom** |  |  | 20 |  |  |  |  |
 | **Opis projektnog zadatka** |  |  | 3 |  |  |  | 1 |
 | **Funkcionalni zahtjevi** |  |  | 3 | 1 | 2 |  | 1 |
 | **Opis ostalih zahtjeva** |  |  | 0.5 | 0.5 |  |  |  |
@@ -114,7 +122,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Ispitivanje programskog rješenja** |  |  |  |  |  |  | 0,5 |
 | **Dijagram razmještaja** |  |  |  |  |  |  |  |
 | **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
-| **Dnevnik sastajanja** |  |  | 0.5 |  |  |  | 1 |
+| **Dnevnik sastajanja** |  |  | 1.5 |  |  |  | 1 |
 | **Zaključak i budući rad** |  |  |  |  |  |  | 2 |
 | **Popis literature** |  |  | 0.1 |  |  |  |  |
 | **Istraživanje tehnologija** |  |  | 1.5 | 25 |  |  | 20 |
