@@ -104,13 +104,13 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 |:---:|---|---|---|---|---|---|---|
 | **Upravljanje projektom** |  |  | 20 |  |  |  |  |
 | **Opis projektnog zadatka** |  |  | 3 |  |  |  | 1 |
-| **Funkcionalni zahtjevi** |  |  | 3 | 1 | 2 |  | 1 |
+| **Funkcionalni zahtjevi** | 1 |  | 3 | 1 | 2 |  | 1 |
 | **Opis ostalih zahtjeva** |  |  | 0.5 | 0.5 |  |  |  |
 | **Dijagrami obrazaca uporabe** |  |  | 7 |  |  |  | 2 |
 | **Opis obrazaca uporabe** | | | 3.5 | | | |1 |
 | **Sekvencijski dijagrami** |  |  |  |  | 4 |  |  |
 | **Arhitektura i dizajn sustava** |  |  | 0.5 | 5 | 0.5 |  | 0,5 |
-| **Opis baze podataka** |  |  |  |  |  |  |  |
+| **Opis baze podataka** | 3.5 |  |  |  |  |  |  |
 | **Implementacija baze podataka** |  |  |  | 10 |  |  |  |
 | **Implementacija poslužiteljske strane** |  |  |  | 20 | 0.5 |  |  |
 | **Implementacija klijentske strane** |  |  |  |  |  |  |  |
@@ -122,10 +122,10 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Ispitivanje programskog rješenja** |  |  |  |  |  |  | 0,5 |
 | **Dijagram razmještaja** |  |  |  |  |  |  |  |
 | **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
-| **Dnevnik sastajanja** |  |  | 1.5 |  |  |  | 1 |
+| **Dnevnik sastajanja** | 0.5 |  | 1.5 |  |  |  | 1 |
 | **Zaključak i budući rad** |  |  |  |  |  |  | 2 |
 | **Popis literature** |  |  | 0.1 |  |  |  |  |
-| **Istraživanje tehnologija** |  |  | 1.5 | 25 |  |  | 20 |
+| **Istraživanje tehnologija** | 15 |  | 1.5 | 25 |  |  | 20 |
 
 # Dijagram pregleda promjena
 
