@@ -9,7 +9,7 @@
 | 0.2.4 | Dijagrami obrazaca uporabe ažurirani | Laljak | 6.11.2024. |
 | 0.2.5 | Popravljeni sekvencijski dijagrami i dodani opisi | Maček | 7.11.2024. |
 | 0.3 | Arhitektura i dizajn sustava 1. verzija | Kanjuh | 7.11.2024. |
-|  |  |  |  |
+| 0.3.1 | Dodana prva inačica opisa obrazaca uporabe | Laljak | 8.11.2024. |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
