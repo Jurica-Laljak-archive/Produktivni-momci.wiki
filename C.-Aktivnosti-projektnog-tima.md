@@ -16,7 +16,7 @@ Prisutni svi članovi grupe
 
 Datum: 21.10.2024.
 
-Prisutni svi članovi grupe osim Ivana K, Ivana S, Andrije
+Prisutni svi članovi grupe osim Kanjuh, Stipic, Maček
 
 - podijelili uloge
 - zapisali funkcijske zahtjeve
@@ -26,7 +26,7 @@ Prisutni svi članovi grupe osim Ivana K, Ivana S, Andrije
 
 Datum: 22.10.2024.
 
-Prisutni svi članovi grupe osim Ivana S
+Prisutni svi članovi grupe osim Stipic
 
 - problem kreiranja događaja
 - OAuth protokol (nefunkcionalni)
@@ -52,7 +52,7 @@ Prisutni svi članovi grupe
 
 Datum: 29.10.2024.
 
-Prisutni svi članovi grupe osim Dine
+Prisutni svi članovi grupe osim Hodžić-Tumpić
 
 - pratiti što se predaje za 1., a što za 2. reviziju
 - problem s private repozitorijem, ne vidi se wiki
@@ -90,7 +90,7 @@ Prisutni Laljak, Stipic
 
 Datum: 10.11.2024.
 
-Pristuni svi članovi osim Stipic
+Pristuni svi članovi grupe osim Stipic
 
 - predstavljena v1.0 aplikacije
 - dogovoreni detalji vezani uz prezentaciju inicijalne verzije aplikacije
