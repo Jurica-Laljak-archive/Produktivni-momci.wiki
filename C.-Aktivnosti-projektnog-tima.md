@@ -101,9 +101,17 @@ Pristuni svi članovi osim Stipic
 
 Datum: 12.11.2024.
 
-Prisutni svi članovi
+Prisutni svi članovi grupe
 
-- predstavljena inicijalna verzija aplikacija pred dionicima
+- predstavljena inicijalna verzija aplikacija pred naručiteljima
+
+#### 6. sastanak grupe
+
+Datum: 14.11.2024.
+
+Prisutni svi članovi grupe
+
+- 
 
 # Plan rada
 
@@ -113,12 +121,12 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 |  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Jurica Laljak** | **Ivan Kanjuh** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
 |:---:|---|---|---|---|---|---|---|
-| **Upravljanje projektom** |  |  | 20 |  |  |  |  |
-| **Opis projektnog zadatka** |  |  | 3 |  |  |  | 1 |
+| **Upravljanje projektom** |  |  | 22.5 |  |  |  |  |
+| **Opis projektnog zadatka** |  |  | 3.5 |  |  |  | 1 |
 | **Funkcionalni zahtjevi** | 1 | 2 | 3 | 1 | 2 | 2 | 1 |
 | **Opis ostalih zahtjeva** |  | 0.5 | 0.5 | 0.5 |  | 0.5 |  |
 | **Dijagrami obrazaca uporabe** |  |  | 7 |  |  |  | 2 |
-| **Opis obrazaca uporabe** | | | 3.5 | | | |1 |
+| **Opis obrazaca uporabe** | | | 7.5 | | | |1 |
 | **Sekvencijski dijagrami** |  |  |  |  | 4 |  |  |
 | **Arhitektura i dizajn sustava** |  |  | 0.5 | 5 | 0.5 |  | 0,5 |
 | **Opis baze podataka** | 3.5 |  |  |  |  |  |  |
@@ -135,7 +143,6 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
 | **Dnevnik sastajanja** | 0.5 | 0.5 | 1.5 |  |  |  | 1 |
 | **Zaključak i budući rad** |  |  |  |  |  |  | 2 |
-| **Popis literature** |  |  | 0.1 |  |  |  |  |
 | **Istraživanje tehnologija** | 15 |20  | 1.5 | 25 |  | 20 | 20 |
 
 # Dijagram pregleda promjena
