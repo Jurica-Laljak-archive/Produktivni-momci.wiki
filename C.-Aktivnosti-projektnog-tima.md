@@ -124,7 +124,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Opis baze podataka** | 3.5 |  |  |  |  |  |  |
 | **Implementacija baze podataka** |  |  |  | 15 |  |  |  |
 | **Implementacija poslužiteljske strane** |  |  |  | 25 | 0.5 |  |  |
-| **Implementacija klijentske strane** |  | 25 |  |  |  | 18 |  |
+| **Implementacija klijentske strane** |  | 25 |  |  |  | 20 |  |
 | **Dijagram razreda** |  |  |  |  |  |  |  |
 | **Puštanje u pogon** |  |  |  |  | 3 |  |  |
 | **Dijagram stanja** |  |  |  |  |  |  |  |
