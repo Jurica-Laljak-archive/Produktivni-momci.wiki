@@ -103,7 +103,7 @@ Datum: 12.11.2024.
 
 Prisutni svi članovi grupe
 
-- predstavljena inicijalna verzija aplikacija pred naručiteljima
+- predstavljena inicijalna verzija aplikacije pred naručiteljima
 
 #### 6. sastanak grupe
 
@@ -145,7 +145,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Zaključak i budući rad** |  |  |  |  |  |  | 2 |
 | **Istraživanje tehnologija** | 15 |20  | 1.5 | 25 |  | 20 | 20 |
 | - | - | - | - | - | - | - | - |
-| **Suma (1. ciklus)** |  |  |  |  |  |  |  |
+| **Ukupno (1. ciklus)** |  |  |  |  |  |  |  |
 
 # Dijagram pregleda promjena
 
