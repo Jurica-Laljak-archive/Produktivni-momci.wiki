@@ -123,6 +123,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 |:---:|---|---|---|---|---|---|---|
 | **Upravljanje projektom** |  |  | 22.5 |  |  |  |  |
 | **Opis projektnog zadatka** |  |  | 3.5 |  |  |  | 1 |
+| **Gantogram** |  |  |  |  |  |  | 4 |
 | **Funkcionalni zahtjevi** | 1 | 2 | 3 | 1 | 2 | 2 | 1 |
 | **Opis ostalih zahtjeva** |  | 0.5 | 0.5 | 0.5 |  | 0.5 |  |
 | **Dijagrami obrazaca uporabe** |  |  | 7 |  |  |  | 2 |
@@ -131,8 +132,8 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Arhitektura i dizajn sustava** |  |  | 0.5 | 5 | 0.5 |  | 0,5 |
 | **Opis baze podataka** | 3.5 |  |  |  |  |  |  |
 | **Implementacija baze podataka** |  |  |  | 15 |  |  |  |
-| **Implementacija poslužiteljske strane** |  |  |  | 30 | 0.5 | 7 |  |
-| **Implementacija klijentske strane** |  | 25 |  |  |  | 20 |  |
+| **Implementacija poslužiteljske strane** |  |  |  | 30 | 0.5 | 7 | 5 |
+| **Implementacija klijentske strane** |  | 25 |  |  |  | 20 | 15 |
 | **Dijagram razreda** |  |  |  |  |  |  |  |
 | **Puštanje u pogon** |  |  |  |  | 3 |  |  |
 | **Dijagram stanja** |  |  |  |  |  |  |  |
@@ -143,7 +144,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
 | **Dnevnik sastajanja** | 0.5 | 0.5 | 1.5 |  |  |  | 1 |
 | **Zaključak i budući rad** |  |  |  |  |  |  | 2 |
-| **Istraživanje tehnologija** | 15 |20  | 1.5 | 25 |  | 20 | 20 |
+| **Istraživanje tehnologija** | 15 |20  | 1.5 | 25 |  | 20 | 25 |
 | - | - | - | - | - | - | - | - |
 | **Ukupno (1. ciklus)** |  |  |  |  |  |  |  |
 
