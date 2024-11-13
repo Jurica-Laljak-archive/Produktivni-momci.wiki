@@ -114,6 +114,7 @@ Prisutni svi članovi grupe
 - 
 
 # Plan rada
+![Blue Aesthetic Professional Gantt Graph (Whiteboard)](https://github.com/user-attachments/assets/5f54f711-70d1-4d57-b2fa-b6177d551a77)
 
 # Tablica aktivnosti
 
