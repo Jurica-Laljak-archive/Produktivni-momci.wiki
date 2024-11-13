@@ -10,7 +10,7 @@
 | 0.2.5 | Popravljeni sekvencijski dijagrami i dodani opisi | Maček | 7.11.2024. |
 | 0.3 | Arhitektura i dizajn sustava 1. verzija | Kanjuh | 7.11.2024. |
 | 0.3.1 | Dodana prva inačica opisa obrazaca uporabe | Laljak | 8.11.2024. |
-|  |  |  |  |
+| 0.3.2 | Uređen opis projektnog zadatka | Laljak | 13.11.2024. |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
