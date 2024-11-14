@@ -126,14 +126,14 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 |  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Jurica Laljak** | **Ivan Kanjuh** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
 |:---:|---|---|---|---|---|---|---|
-| **Upravljanje projektom** |  |  | 22.5 |  |  | 7.5 |  |
-| **Opis projektnog zadatka** |  |  | 3.5 |  |  |  | 1 |
+| **Upravljanje projektom** |  |  | 30 |  |  | 7.5 |  |
+| **Opis projektnog zadatka** |  |  | 4.5 |  |  |  | 1 |
 | **Gantogram** |  |  |  |  |  |  | 4 |
-| **Funkcionalni zahtjevi** | 1 | 2 | 3 | 1 | 2 | 2 | 1 |
+| **Funkcionalni zahtjevi** | 1 | 2 | 3.5 | 1 | 2 | 2 | 1 |
 | **Opis ostalih zahtjeva** |  | 0.5 | 0.5 | 0.5 |  | 0.5 |  |
 | **Dijagrami obrazaca uporabe** |  |  | 7 |  |  |  | 2 |
-| **Opis obrazaca uporabe** | | | 7.5 | | | |1 |
-| **Sekvencijski dijagrami** |  |  |  |  | 7 |  |  |
+| **Opis obrazaca uporabe** | | | 9 | | | | 1 |
+| **Sekvencijski dijagrami** |  |  | |  | 7 |  |  |
 | **Arhitektura i dizajn sustava** |  |  | 0.5 | 5 | 0.5 |  | 0,5 |
 | **Opis baze podataka** | 3.5 |  |  |  |  |  |  |
 | **Implementacija baze podataka** |  |  |  | 15 |  |  |  |
@@ -148,7 +148,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Dijagram razmještaja** |  |  |  |  |  |  |  |
 | **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
 | **Dnevnik sastajanja** | 0.5 | 0.5 | 1.5 |  |  |  | 1 |
-| **Zaključak i budući rad** |  |  |  |  |  |  | 2 |
+| **Zaključak i budući rad** |  |  | 0.5 |  |  |  | 2 |
 | **Istraživanje tehnologija** | 15 |20  | 1.5 | 25 |  | 20 | 25 |
 | - | - | - | - | - | - | - | - |
 | **Ukupno (1. ciklus)** |  |  |  |  |  |  |  |
