@@ -1,9 +1,9 @@
-[1] https://www.muzika.hr/svi-hrvatski-festivali-na-jednom-mjestu/
+[1] Muzika.hr, https://www.muzika.hr/svi-hrvatski-festivali-na-jednom-mjestu/
 
-[2] https://www.inmusicfestival.com/shop/ulaznice 
+[2] Imusicfestival, https://www.inmusicfestival.com/shop/ulaznice 
 
-[3] https://www.ticketswap.com/
+[3] TicketSwap, https://www.ticketswap.com/
 
-[4] https://www.thexchange.live/ 
+[4] theXchange, https://www.thexchange.live/ 
 
-[5] https://www.eventim-exchange.com/ 
+[5] Eventim, https://www.eventim-exchange.com/ 
