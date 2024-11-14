@@ -137,7 +137,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Arhitektura i dizajn sustava**         |                  |                        | 0.5               | 5               | 0.5               |                 | 0,5             |
 | **Opis baze podataka**                   | 5                |                        |                   |                 |                   |                 |                 |
 | **Implementacija baze podataka**         |                  |                        |                   | 15              |                   |                 |                 |
-| **Implementacija poslužiteljske strane** |                  |                        |                   | 30              | 5                 |                 | 5               |
+| **Implementacija poslužiteljske strane** |                  |                        |                   | 30              | 10                |                 | 5               |
 | **Implementacija klijentske strane**     |                  | 25                     |                   |                 |                   | 20              | 7               |
 | **Dijagram razreda**                     | 3.5              |                        |                   |                 |                   |                 |                 |
 | **Puštanje u pogon**                     |                  |                        |                   |                 | 22                |                 |                 |
@@ -151,7 +151,7 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Zaključak i budući rad**               |                  |                        | 0.5               |                 |                   |                 | 2               |
 | **Istraživanje tehnologija**             | 15               | 20                     | 1.5               | 25              | 10                | 20              | 25              |
 | -                                        | -                | -                      | -                 | -               | -                 | -               | -               |
-| **Ukupno (1. ciklus)**                   | 34               | 58                     | 67.5              | 86.5            | 56.5              | 52.5            | 58              |
+| **Ukupno (1. ciklus)**                   | 34               | 58                     | 67.5              | 86.5            | 61.5              | 52.5            | 58              |
 
 # Dijagram pregleda promjena
 
