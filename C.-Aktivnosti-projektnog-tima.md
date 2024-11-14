@@ -159,3 +159,31 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 # Ključni izazovi i rješenja
 
+### Izazovi pri komunikaciji
+Nedovoljna i nejasna komunikacija dovodi do dodatnih problema poput slabljenja timskog duha, različitih pogleda na projekt i kašnjenja pri izradi projekta, različitih očekivanja i tumačenja.
+
+Rješenja: poticanje slobode izražavanja na sastancima, uz poštivanje kodeksa ponašanja tima. Jasno definiranje ciljeva. Ohrabrenje članova tima da bez oklijevanja traže dodatna pojašnjenja. Redovita komunikacija putem odabranih kanala.
+
+### Upravljanje vremenom 
+Loše planiranje i upravljanje vremenom može dovesti do prekoračenja zadanih rokova, a u blažem slučaju jedva pravovremeno izvršavanje zadataka popraćeno povećanim stresom. 
+
+Rješenja: praćenje trenutačnog stanja projekta i plana razvoja. Kontinuiran rad i praćenje napretka. Pravilna podjela odgovornosti i redovito podsjećanje na vremenske okvire.
+
+### Otkrivanje pogrešaka u kodu
+
+Rješenje: pravovremeno i detaljno testiranje koda.
+
+### Styling web-aplikacije 
+Poboljšanje vizualne kvalitete web-aplikacije.
+
+Rješenja: detaljno istraživanje tehnologija i pristupa vizualnom dizajnu, želja za poboljšanjem i pronalaskom relevantnih rješenja, „trial and error“ – isprobavanje i učenje iz pogrešaka koje se počine pri izradi.
+
+### Smanjenje potrebnog vremena za dohvaćanje podataka iz baze 
+
+Rješenja: optimizacija postojećih rješenja na backendu radi bržeg dohvaćanje generiranih oglasa i prikaza rezultata pretraživanja.
+
+### Motivacija tima 
+Pad motivacije članova tima može se dogoditi zbog suočavanja s izazovima i neočekivanim poteškoćama.
+
+Rješenja: upornost u radu, redovite povratne informacije o kvaliteti obavljenog posla, organizacija aktivnosti za jačanje timskog duha (teambuilding).
+
