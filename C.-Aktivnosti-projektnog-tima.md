@@ -115,7 +115,7 @@ Prisutni svi članovi grupe
 
 # Plan rada
 
-**Napomena: Plan rada se u punoj rezoluciji ne može prikazati na ovoj stranici. Za pregled slike u punoj rezulociji preporučamo opciju "Otvori u novom prozoru" ("Open in new tab").**
+**Napomena: Plan rada se u punoj rezoluciji ne može prikazati na ovoj stranici. Za pregled slike u punoj rezulociji preporučamo opciju "Otvori sliku u novom prozoru" ("Open image in new tab").**
 
 ![Blue Aesthetic Professional Gantt Graph (Whiteboard)](https://github.com/user-attachments/assets/5f54f711-70d1-4d57-b2fa-b6177d551a77)
 
