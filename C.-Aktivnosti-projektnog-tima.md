@@ -109,9 +109,11 @@ Prisutni svi članovi grupe
 
 Datum: 14.11.2024.
 
-Prisutni svi članovi grupe
+Prisutni svi članovi grupe osim Pogač, Stipic
 
-- 
+- predstavljen dijagram razreda
+- pregledana, te dorađena zadnja inačica dokumentacije
+- dogovoren raspored za 2. ciklus projekta
 
 # Plan rada
 
