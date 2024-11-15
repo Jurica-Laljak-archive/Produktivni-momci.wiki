@@ -13,4 +13,4 @@
 | 0.3.2 | Uređen opis projektnog zadatka | Laljak | 13.11.2024. |
 | 0.3.3 | Dodan opis baze podataka | Barišić | 13.11.2024. |
 | 0.4 | Dodan incijalni dijagram razreda | Barišić | 14.11.2024. |
-| 0.4.1 |  |  |  |
+| 0.4.1 | Dodani dijagrami razreda i njihovi opisi | Barišić | 15.11.2024. |
