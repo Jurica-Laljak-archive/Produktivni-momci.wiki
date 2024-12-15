@@ -1,9 +1,25 @@
 # Poslužitelj
 
-**POST /api/korisnici {}**
+**POST /api/preference/oglasi/filter {}**
 Opis: kreiranje novog korisnika.
 
-Reqbody: 
+ReqHeaders: `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+    "imeIzvodaca": "John",
+    "prezimeIzvodaca": "Doe"
+}`
+</br>
+
+ResHeaders:
+
+Resbody (JSON):
+`{
+}`
 
 
 
