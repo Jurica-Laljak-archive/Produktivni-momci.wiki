@@ -1,6 +1,6 @@
 # Poslužitelj
 
-**POST /api/preference/oglasi/filter**
+### /api/preference/oglasi/filter (POST)
 
 Opis: kreiranje novog korisnika.
 
@@ -22,6 +22,9 @@ Slučaj 1 = 200 OK:
 Resbody (JSON):
 `{}`
 
+
+<br/>
+
 Slučaj 2 = 500 Internal Server Error:
 
 Resbody (JSON):
@@ -29,8 +32,12 @@ Resbody (JSON):
 TO-DO
 }`
 
+<br/>
+<br/>
 
+### ...
 
+...
 
 # Klijent
 
