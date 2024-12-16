@@ -17,12 +17,12 @@ Reqbody (JSON):
 
 <br/>
 
-1. slučaj = 200 OK:
+Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{}`
 
-2. slučaj = 500 Internal Server Error:
+Slučaj 2 = 500 Internal Server Error:
 
 Resbody (JSON):
 `{
