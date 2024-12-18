@@ -41,7 +41,7 @@ TO-DO
 
 # Klijent
 
-| **Klijentska ruta** | **Uloge** | **Funkcionalnosti** |
+| **Klijentska ruta** | **Uloge koje imaju dopuštenje** | **Funkcionalnosti** |
 |:---:|:---:|:---:|
 | **_/ (početna)_** | neregistrirani korisnik, registrirani korisnik, administrator | Registracija/Prijava (UC1/UC2), Pregledaj profil (UC3), Kreiraj oglas (UC10), Pretraži oglase (UC14), Pregledaj oglas (UC15) |
 | Direktan pristup /user, /group, /admin |  |  |
