@@ -41,3 +41,22 @@ TO-DO
 
 # Klijent
 
+| **Klijentska ruta** | **Uloge** | **Funkcionalnosti** |
+|:---:|:---:|:---:|
+| **_/ (početna)_** | neregistrirani korisnik, registrirani korisnik, administrator | Registracija/Prijava (UC1/UC2), Pregledaj profil (UC3), Kreiraj oglas (UC10), Pretraži oglase (UC14), Pregledaj oglas (UC15) |
+| Direktan pristup /user, /group, /admin |  |  |
+| Pregled oglasa | - \|\| - | Lajkaj oglas, Ignoriraj oglas, Prikaži vremensku prognozu (UC16), Pregledaj tuđi korisnički profil (UC22) |
+| . |  |  |
+| **_/user (korisnička)_** | registrirani korisnik | - |
+| Default = Korisnički podaci | - \|\| - | Logout (UC2),Uredi podatke (UC4), Uredi preferencije (UC5), Obriši profil (UC7) |
+| Ulaznice | - \|\| - | Pregledaj sve ulaznice, Dodaj ulaznicu (UC6),  |
+| Oglasi | - \|\| - | Pregledaj sve oglase, Uredi oglas (UC12), Obriši oglas (UC13), Pregledaj povijest transakcija, Koš za smeće oglasa |
+| . |  |  |
+| **_/viewuser (tuđi korisnik)_** | registrirani korisnik | Prati korisnika (UC23), Dodaj u grupu (UC27) |
+| . |  |  |
+| **_/group (grupna)_** | registrirani korisnik | Pregledaj popis grupa, Pregledaj sve grupne transakcije |
+| Pregled određene grupe | - \|\| - | Uredi grupu (UC25), Obriši grupu (UC26), Dodaj korisnika u grupu (UC27), Pregledaj aktivne grupne transakcije |
+| . |  |  |
+| **_/admin (administratorska)_** | administrator | Kreiraj izvještaj (UC9) |
+| . |  |  |
+| **_Cijela aplikacija_** | registrirani korisnik | Obavijesti korisnika o novom događaju (UC11), Obavijesti o uspješno obavljenoj transakciji |
