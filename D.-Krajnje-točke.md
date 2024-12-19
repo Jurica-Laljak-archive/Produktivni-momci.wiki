@@ -103,6 +103,7 @@ TO-DO
 
 <br/>
 <br/>
+
 ### /api/oglasi (GET)
 
 Opis: dohvaćanje svih oglasa
@@ -171,6 +172,7 @@ TO-DO
 
 <br/>
 <br/>
+
 ### /api/oglasi/{oglas_id}/izvodaci (GET)
 
 Opis: dohvaćanje svih izvođača koji nastupaju na koncertu za koji je ulaznica u oglasu sa specificiranim id-jem
