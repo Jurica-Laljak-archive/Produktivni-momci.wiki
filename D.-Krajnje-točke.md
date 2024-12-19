@@ -69,6 +69,142 @@ TO-DO
 
 <br/>
 <br/>
+### /api/oglasi/{id} (GET)
+
+Opis: dohvaćanje oglasa sa specificiranim id-jem
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+### /api/oglasi (GET)
+
+Opis: dohvaćanje svih oglasa
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+### /api/oglasi/list/{broj_random_oglasa} (GET)
+
+Opis: dohvaćanje specificiranog broja nasumičnih oglasa
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+### /api/oglasi/{oglas_id}/izvodaci (GET)
+
+Opis: dohvaćanje svih izvođača koji nastupaju na koncertu za koji je ulaznica u oglasu sa specificiranim id-jem
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
 ### ...
 
 ...
