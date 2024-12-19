@@ -139,6 +139,7 @@ TO-DO
 
 <br/>
 <br/>
+
 ### /api/oglasi/list/{broj_random_oglasa} (GET)
 
 Opis: dohvaćanje specificiranog broja nasumičnih oglasa
