@@ -209,6 +209,111 @@ TO-DO
 
 <br/>
 <br/>
+
+### /api/korisnici (POST)
+
+Opis: kreiranje novog korisnika
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/korisnici/{id} (GET)
+
+Opis: dohvaćanje korisnika sa specificiranim id-jem
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/korisnici (GET)
+
+Opis: dohvaćanje svih korisnika
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
 ### ...
 
 ...
