@@ -489,6 +489,146 @@ TO-DO
 
 <br/>
 <br/>
+
+### /login (GET)
+
+Opis: dohvaćanje login stranice
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/izvodaci (POST)
+
+Opis: kreiranje novog izvođača
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/izvodaci/{id} (GET)
+
+Opis: dohvaćanje izvođača sa specificiranim id-jem
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/izvodaci (GET)
+
+Opis: dohvaćanje svih izvođača
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
 ### ...
 
 ...
