@@ -384,6 +384,111 @@ TO-DO
 
 <br/>
 <br/>
+
+### /api/ulaznice (POST)
+
+Opis: kreiranje nove ulaznice
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/ulaznice/{id} (GET)
+
+Opis: dohvaćanje ulaznice sa specificiranim id-jem
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/ulaznice (GET)
+
+Opis: dohvaćanje svih ulaznica
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
 ### ...
 
 ...
