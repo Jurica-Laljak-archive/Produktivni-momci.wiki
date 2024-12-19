@@ -67,8 +67,8 @@ Resbody (JSON):
 TO-DO
 }`
 
-<br/>
-<br/>
+
+
 ### /api/oglasi/{id} (GET)
 
 Opis: dohvaćanje oglasa sa specificiranim id-jem
