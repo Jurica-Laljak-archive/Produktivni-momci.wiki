@@ -308,13 +308,14 @@ Resbody (JSON):
 
 Opis: dohvaćanje svih korisnika
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -322,9 +323,32 @@ TO-DO
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`{
-TO-DO
-}`
+`[
+    {
+        "idKorisnika": null,
+        "imeKorisnika": "John",
+        "prezimeKorisnika": "Doe",
+        "emailKorisnika": "johndoe@gmail.com",
+        "brMobKorisnika": "0910000000",
+        "fotoKorisnika": "john_doe_foto_test",
+        "googleId": "john_doe_googleid_test",
+        "omiljeniIzvodaciIds": [],
+        "oglasiIds": [],
+        "omiljeniZanroviIds": []
+    },
+    {
+	"idKorisnika": null,
+	"imeKorisnika": "Jane",
+	"prezimeKorisnika": "Doe",
+	"emailKorisnika": "janedoe@gmail.com",
+	"brMobKorisnika": "0919999999",
+	"fotoKorisnika": "jane_doe_foto_test",
+	"googleId": "jane_doe_googleid_test",
+        "omiljeniIzvodaciIds": [],
+        "oglasiIds": [],
+        "omiljeniZanroviIds": []
+    }
+]`
 
 
 <br/>
