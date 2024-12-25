@@ -232,7 +232,7 @@ Reqbody (JSON):
 
 <br/>
 
-Slučaj 1 = 200 OK:
+Slučaj 1 = 201 CREATED:
 
 Resbody (JSON):
 `{
@@ -264,13 +264,14 @@ Resbody (JSON):
 
 Opis: dohvaćanje korisnika sa specificiranim id-jem
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -279,17 +280,25 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-TO-DO
+    "idKorisnika": null,
+    "imeKorisnika": "John",
+    "prezimeKorisnika": "Doe",
+    "emailKorisnika": "johndoe@gmail.com",
+    "brMobKorisnika": "0910000000",
+    "fotoKorisnika": "john_doe_foto_test",
+    "googleId": "john_doe_googleid_test",
+    "omiljeniIzvodaciIds": [],
+    "oglasiIds": [],
+    "omiljeniZanroviIds": []
 }`
 
 
 <br/>
 
-Slučaj 2 = 500 Internal Server Error:
+Slučaj 2 = 404 Not Found:
 
 Resbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
