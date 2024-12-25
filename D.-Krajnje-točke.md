@@ -639,13 +639,14 @@ TO-DO
 
 Opis: dohvaćanje podataka o korisniku
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -654,7 +655,28 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-TO-DO
+    "authorities": [
+        {
+            "authority": "315951593348245210247"
+        }
+    ],
+    "details": null,
+    "authenticated": true,
+    "principal": {
+        "password": "",
+        "username": "315951593348245210247",
+        "authorities": [
+            {
+                "authority": "315951593348245210247"
+            }
+        ],
+        "accountNonExpired": true,
+        "accountNonLocked": true,
+        "credentialsNonExpired": true,
+        "enabled": true
+    },
+    "credentials": "",
+    "name": "315951593348245210247"
 }`
 
 
@@ -664,7 +686,6 @@ Slučaj 2 = 500 Internal Server Error:
 
 Resbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
