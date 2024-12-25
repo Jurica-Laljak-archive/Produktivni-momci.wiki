@@ -48,7 +48,7 @@ Reqhead (JSON):
 Reqbody (JSON):
 `{
     "status": "ACTIVE",
-    "korisnikId": null,
+    "korisnikId": 1,
     "ulaznicaId": 1
 }`
 
