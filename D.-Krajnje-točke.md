@@ -389,22 +389,33 @@ TO-DO
 
 Opis: kreiranje nove ulaznice
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
+  "datumKoncerta": "2024-12-28",
+  "lokacijaKoncerta": "Arena Zagreb",
+  "odabranaZona": "PARTER",
+  "vrstaUlaznice": "STANDARD"
 }`
 
 <br/>
 
-Slučaj 1 = 200 OK:
+Slučaj 1 = 201 CREATED:
 
 Resbody (JSON):
 `{
-TO-DO
+    "idKoncerta": 1,
+    "datumKoncerta": "2024-12-28",
+    "lokacijaKoncerta": "Arena Zagreb",
+    "odabranaZona": "PARTER",
+    "vrstaUlaznice": "STANDARD",
+    "izvodaciIds": [],
+    "oglasiIds": []
 }`
 
 
@@ -414,7 +425,6 @@ Slučaj 2 = 500 Internal Server Error:
 
 Resbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
