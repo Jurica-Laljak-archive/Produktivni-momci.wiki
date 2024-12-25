@@ -576,22 +576,34 @@ TO-DO
 
 Opis: kreiranje novog izvođača
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
-}`
+  "imeIzvodaca": "Josip",
+  "prezimeIzvodaca": "Pekas",
+  "starostIzvodaca": 21,
+  "fotoIzvodaca": "josip_pekas_foto_test"
+}
+`
 
 <br/>
 
-Slučaj 1 = 200 OK:
+Slučaj 1 = 201 CREATED:
 
 Resbody (JSON):
 `{
-TO-DO
+    "idIzvodaca": 1,
+    "imeIzvodaca": "Josip",
+    "prezimeIzvodaca": "Pekas",
+    "starostIzvodaca": 21,
+    "zanrId": null,
+    "fotoIzvodaca": "josip_pekas_foto_test",
+    "korisniciKojiSlusajuIds": []
 }`
 
 
@@ -600,9 +612,7 @@ TO-DO
 Slučaj 2 = 500 Internal Server Error:
 
 Resbody (JSON):
-`{
-TO-DO
-}`
+`{}`
 
 <br/>
 <br/>
@@ -611,13 +621,14 @@ TO-DO
 
 Opis: dohvaćanje izvođača sa specificiranim id-jem
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -626,17 +637,22 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-TO-DO
+    "idIzvodaca": 1,
+    "imeIzvodaca": "Josip",
+    "prezimeIzvodaca": "Pekas",
+    "starostIzvodaca": 21,
+    "zanrId": null,
+    "fotoIzvodaca": "josip_pekas_foto_test",
+    "korisniciKojiSlusajuIds": []
 }`
 
 
 <br/>
 
-Slučaj 2 = 500 Internal Server Error:
+Slučaj 2 = 404 Not Found:
 
 Resbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
