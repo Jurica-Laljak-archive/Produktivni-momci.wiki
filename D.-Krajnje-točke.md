@@ -39,13 +39,17 @@ TO-DO
 
 Opis: kreiranje novog oglasa
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
+    "status": "ACTIVE",
+    "korisnikId": null,
+    "ulaznicaId": 1
 }`
 
 <br/>
@@ -74,13 +78,14 @@ TO-DO
 
 Opis: dohvaćanje oglasa sa specificiranim id-jem
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -89,17 +94,16 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-TO-DO
+  TO-DO
 }`
 
 
 <br/>
 
-Slučaj 2 = 500 Internal Server Error:
+Slučaj 2 = 404 NOT FOUND:
 
 Resbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
