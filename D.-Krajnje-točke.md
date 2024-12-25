@@ -662,13 +662,14 @@ Resbody (JSON):
 
 Opis: dohvaćanje svih izvođača
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -676,9 +677,26 @@ TO-DO
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`{
-TO-DO
-}`
+`[
+    {
+        "idIzvodaca": 1,
+        "imeIzvodaca": "Josip",
+        "prezimeIzvodaca": "Pekas",
+        "starostIzvodaca": 21,
+        "zanrId": null,
+        "fotoIzvodaca": "josip_pekas_foto_test",
+        "korisniciKojiSlusajuIds": []
+    },
+    {
+        "idIzvodaca": 2,
+        "imeIzvodaca": "Miroslav",
+        "prezimeIzvodaca": "Škoro",
+        "starostIzvodaca": 62,
+        "zanrId": null,
+        "fotoIzvodaca": "miroslav_skoro_foto_test",
+        "korisniciKojiSlusajuIds": []
+    }
+]`
 
 
 <br/>
