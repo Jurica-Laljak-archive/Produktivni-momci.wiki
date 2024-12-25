@@ -499,13 +499,14 @@ Resbody (JSON):
 
 Opis: dohvaćanje svih ulaznica
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -513,9 +514,26 @@ TO-DO
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`{
-TO-DO
-}`
+`[
+    {
+        "idKoncerta": 1,
+        "datumKoncerta": "2024-12-28",
+        "lokacijaKoncerta": "Arena Zagreb",
+        "odabranaZona": "PARTER",
+        "vrstaUlaznice": "STANDARD",
+        "izvodaciIds": [],
+        "oglasiIds": []
+    },
+    {
+        "idKoncerta": 2,
+        "datumKoncerta": "2025-02-08",
+        "lokacijaKoncerta": "Tvornica kulture",
+        "odabranaZona": "PARTER",
+        "vrstaUlaznice": "STANDARD",
+        "izvodaciIds": [],
+        "oglasiIds": []
+    }
+]`
 
 
 <br/>
