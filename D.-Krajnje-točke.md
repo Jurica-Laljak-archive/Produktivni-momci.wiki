@@ -214,13 +214,20 @@ TO-DO
 
 Opis: kreiranje novog korisnika
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
+    "imeKorisnika":"John",
+    "prezimeKorisnika":"Doe",
+    "emailKorisnika":"johndoe@gmail.com",
+    "brMobKorisnika":"0910000000",
+    "fotoKorisnika":"john_doe_foto_test",
+    "googleId":"john_doe_googleid_test"
 }`
 
 <br/>
@@ -229,7 +236,16 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-TO-DO
+    "idKorisnika": null,
+    "imeKorisnika": "John",
+    "prezimeKorisnika": "Doe",
+    "emailKorisnika": "johndoe@gmail.com",
+    "brMobKorisnika": "0910000000",
+    "fotoKorisnika": "john_doe_foto_test",
+    "googleId": "john_doe_googleid_test",
+    "omiljeniIzvodaciIds": [],
+    "oglasiIds": [],
+    "omiljeniZanroviIds": []
 }`
 
 
@@ -239,7 +255,6 @@ Slučaj 2 = 500 Internal Server Error:
 
 Resbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -434,13 +449,14 @@ Resbody (JSON):
 
 Opis: dohvaćanje ulaznice sa specificiranim id-jem
 
-Reqhead (JSON): `{
-TO-DO
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
@@ -449,17 +465,22 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-TO-DO
+    "idKoncerta": 1,
+    "datumKoncerta": "2024-12-28",
+    "lokacijaKoncerta": "Arena Zagreb",
+    "odabranaZona": "PARTER",
+    "vrstaUlaznice": "STANDARD",
+    "izvodaciIds": [],
+    "oglasiIds": []
 }`
 
 
 <br/>
 
-Slučaj 2 = 500 Internal Server Error:
+Slučaj 2 = 404 Not Found:
 
 Resbody (JSON):
 `{
-TO-DO
 }`
 
 <br/>
