@@ -875,6 +875,238 @@ TO-DO
 
 <br/>
 <br/>
+
+
+### /api/preference/ulaznice/preuzmi (POST)
+
+Opis: Preuzimanje ulaznice na prijavljenog korisnika
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+    "sifraUlaznice": "VIP_NG_001"
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+    "idUlaznice": 2,
+    "datumKoncerta": "2025-03-22",
+    "lokacijaKoncerta": "Nova Gorica",
+    "odabranaZona": "TRIBINA_A",
+    "vrstaUlaznice": "PREMIUM",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/222/22266_marketing_banner_1522x682_1734094814.png?v=1734094814",
+    "urlInfo": "https://www.entrio.hr/event/ceca-u-novoj-gorici-22266",
+    "status": "PREUZETA",
+    "idKorisnika": 9,
+    "sifraUlaznice": "PREM_NG_002",
+    "izvodaciIds": [
+        1
+    ],
+    "oglasiIds": []
+}`
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+
+### /api/preference/oglasi/kreiraj (POST)
+
+Opis: Kreiranje oglasa prijavljanog korisnika
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+    "ulaznicaId": 1
+}`
+
+<br/>
+
+Slučaj 1 = 201 CREATED:
+
+Resbody (JSON):
+`{
+    "idOglasa": 7,
+    "status": "AKTIVAN",
+    "korisnikId": 9,
+    "ulaznicaId": 2
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+
+### /api/preference/transakcije/provedene (GET)
+
+Opis: Vracanje korisnikovih zavrsenih (povijesti) transakcija
+
+Reqhead (JSON): `{}`
+
+Reqbody (JSON):
+`{}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+ TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+
+### /api/preference/transakcije/aktivne (GET)
+
+Opis: Vracanje korisnikovih aktivnih transakcija koje cekaju potvrdu
+
+Reqhead (JSON): `{}`
+
+Reqbody (JSON):
+`{}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+ TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+
+### /api/preference/oglasi/aktivni (GET)
+
+Opis: Vraca listu aktivnih oglasa koje je korisnik objavio
+
+Reqhead (JSON): `{}`
+
+Reqbody (JSON):
+`{}`
+
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`[
+    {
+        "idOglasa": 6,
+        "status": "AKTIVAN",
+        "korisnikId": 9,
+        "ulaznicaId": 1
+    },
+    {
+        "idOglasa": 7,
+        "status": "AKTIVAN",
+        "korisnikId": 9,
+        "ulaznicaId": 2
+    }
+]`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+
+### /api/preference/korisnici/aktivni-id (GET)
+
+Opis: Vraca id trenutno prijavljenog korisnika
+
+Reqhead (JSON): `{}`
+
+Reqbody (JSON):
+`{}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`9`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
 ### ...
 
 ...
