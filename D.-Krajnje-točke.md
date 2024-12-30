@@ -1111,6 +1111,323 @@ TO-DO
 
 ...
 
+##TBA
+
+### /api/korisnici/{id} (POST)
+
+Opis: uređivanje podataka korisničkoga profila
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/korisnici/{id} (DELETE)
+
+Opis: deaktivacija/brisanje korisničkoga profila
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/grupe/{id} (GET)
+
+Opis: pregledavanje grupe korisnika
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/oglasi/{id} (POST)
+
+Opis: uređivanje oglasa
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/oglasi/{id} (DELETE)
+
+Opis: brisanje oglasa
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/grupe/{id} (POST)
+
+Opis: dodavanje korisnika u grupu
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/grupe (GET)
+
+Opis: pregledavanje svih grupa korisnika
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/grupe/{id} (POST)
+
+Opis: uređivanje grupe korisnika
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/grupe/{id} (DELETE)
+
+Opis: brisanje grupe korisnika
+
+Reqhead (JSON): `{
+TO-DO
+}`
+
+Reqbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
 # Klijent
 
 | **Klijentska ruta** | **Uloge koje imaju dopuštenje** | **Funkcionalnosti** |
