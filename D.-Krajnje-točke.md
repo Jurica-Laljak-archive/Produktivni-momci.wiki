@@ -1077,8 +1077,6 @@ TO-DO
 <br/>
 <br/>
 
-
-
 ### /api/preference/korisnici/aktivni-id (GET)
 
 Opis: Vraca id trenutno prijavljenog korisnika
@@ -1107,6 +1105,60 @@ TO-DO
 
 <br/>
 <br/>
+
+
+
+<br/>
+<br/>
+
+### /api/preference/korisnici/ulaznice (GET)
+
+Opis: Vraca sve preuzete ulaznice trenutno prijavljenog korisnika
+
+Reqhead (JSON): `{}`
+
+Reqbody (JSON):
+`{}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`9`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+[
+    {
+        "idUlaznice": 1,
+        "datumKoncerta": "2025-03-22",
+        "lokacijaKoncerta": "Nova Gorica",
+        "odabranaZona": "VIP_LOZA",
+        "vrstaUlaznice": "VIP",
+        "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/222/22266_marketing_banner_1522x682_1734094814.png?v=1734094814",
+        "urlInfo": "https://www.entrio.hr/event/ceca-u-novoj-gorici-22266",
+        "status": "PREUZETA",
+        "idKorisnika": 9,
+        "sifraUlaznice": "VIP_NG_001",
+        "izvodaciIds": [
+            1
+        ],
+        "oglasiIds": [
+            6
+        ]
+    },
+    ...
+]
+
+<br/>
+<br/>
+
+
 ### ...
 
 ...
