@@ -1125,15 +1125,7 @@ Reqbody (JSON):
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`9`
-
-
-<br/>
-
-Slučaj 2 = 500 Internal Server Error:
-
-Resbody (JSON):
-[
+`[
     {
         "idUlaznice": 1,
         "datumKoncerta": "2025-03-22",
@@ -1153,7 +1145,17 @@ Resbody (JSON):
         ]
     },
     ...
-]
+]`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
 
 <br/>
 <br/>
