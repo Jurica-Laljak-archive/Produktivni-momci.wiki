@@ -776,7 +776,8 @@ Resbody (JSON):
 Opis: dohvaćanje oglasa koji odgovaraju filtru
 
 Reqhead (JSON): `{
-TO-DO
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
@@ -811,7 +812,8 @@ TO-DO
 Opis: ažuriranje korisnikovih žanrovskih preferencija
 
 Reqhead (JSON): `{
-TO-DO
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
@@ -846,7 +848,8 @@ TO-DO
 Opis: dohvaćanje oglasa po korisnikovim preferencijama (po žanrovima koji mu se sviđaju)
 
 Reqhead (JSON): `{
-TO-DO
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
 }`
 
 Reqbody (JSON):
@@ -972,7 +975,10 @@ TO-DO
 
 Opis: Vracanje korisnikovih zavrsenih (povijesti) transakcija
 
-Reqhead (JSON): `{}`
+Reqhead (JSON): `{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
 
 Reqbody (JSON):
 `{}`
@@ -1005,7 +1011,10 @@ TO-DO
 
 Opis: Vracanje korisnikovih aktivnih transakcija koje cekaju potvrdu
 
-Reqhead (JSON): `{}`
+Reqhead (JSON): `{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
 
 Reqbody (JSON):
 `{}`
@@ -1038,7 +1047,10 @@ TO-DO
 
 Opis: Vraca listu aktivnih oglasa koje je korisnik objavio
 
-Reqhead (JSON): `{}`
+Reqhead (JSON): `{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
 
 Reqbody (JSON):
 `{}`
@@ -1081,7 +1093,10 @@ TO-DO
 
 Opis: Vraca id trenutno prijavljenog korisnika
 
-Reqhead (JSON): `{}`
+Reqhead (JSON): `{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
 
 Reqbody (JSON):
 `{}`
@@ -1107,15 +1122,14 @@ TO-DO
 <br/>
 
 
-
-<br/>
-<br/>
-
 ### /api/preference/korisnici/ulaznice (GET)
 
 Opis: Vraca sve preuzete ulaznice trenutno prijavljenog korisnika
 
-Reqhead (JSON): `{}`
+Reqhead (JSON): `{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
 
 Reqbody (JSON):
 `{}`
@@ -1146,6 +1160,60 @@ Resbody (JSON):
     },
     ...
 ]`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+### /api/preference/korisnici/update-info (PATCH)
+
+Opis: Ažuriranje informacija o korisniku (ako ne želite ažurirati šaljete NULL vrijednost)
+
+Reqhead (JSON): `{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+  "imeKorisnika": "Ivan",
+  "prezimeKorisnika": null,
+  "brMobKorisnika": "123456789"
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+    "idKorisnika": 1,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": "123456789",
+    "fotoKorisnika": "https://lh3.googleusercontent.com/a/ACg8ocI2s90K-_mML9Zw5llzX-fEz7a_Nnq8Csgg-djd_JEPGtUST50q=s96-c",
+    "googleId": "107577287352299440903",
+    "omiljeniIzvodaciIds": [],
+    "oglasiIds": [],
+    "omiljeniZanroviIds": [
+        1,
+        2
+    ],
+    "roleIds": [
+        1
+    ]
+}`
 
 
 <br/>
