@@ -169,7 +169,6 @@ Prisutni svi članovi grupe osim Stipić
 - Komentiran dijagram komponenti
 - Dogovorena funkcionalnost koja se mora dostavit za alfa verziju
 - Prokomentiran predložak dokumentacije
-- 
 
 #### 9. sastanak grupe
 
@@ -180,6 +179,8 @@ Prisutni svi članovi grupe
 - Komentiran detaljan pogled za oglas
 - Dogovoren način razmjene ulaznica
 - Dogovoren način obrade obavijesti
+- Zadani novi zadaci
+- Određen termin idućeg sastanka
 
 # Plan rada
 
