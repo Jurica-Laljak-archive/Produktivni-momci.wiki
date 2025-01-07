@@ -160,13 +160,26 @@ Prisutni svi članovi grupe osim Barišić
 - izlučeni novi zadaci
 - dogovoren plan rada za zimske praznike i okvirni termin iduće sjednice
 
+#### 6. konzultacije
+
+Datum: 29.12.2024.
+
+Prisutni svi članovi grupe osim Stipić
+
+- Komentiran dijagram komponenti
+- Dogovorena funkcionalnost koja se mora dostavit za alfa verziju
+- Prokomentiran predložak dokumentacije
+- 
+
 #### 9. sastanak grupe
 
 Datum: 29.12.2024.
 
 Prisutni svi članovi grupe
 
-- 
+- Komentiran detaljan pogled za oglas
+- Dogovoren način razmjene ulaznica
+- Dogovoren način obrade obavijesti
 
 # Plan rada
 
