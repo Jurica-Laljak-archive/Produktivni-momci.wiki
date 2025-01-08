@@ -502,13 +502,22 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-    "idKoncerta": 1,
-    "datumKoncerta": "2024-12-28",
-    "lokacijaKoncerta": "Arena Zagreb",
-    "odabranaZona": "PARTER",
-    "vrstaUlaznice": "STANDARD",
-    "izvodaciIds": [],
-    "oglasiIds": []
+    "idUlaznice": 1,
+    "datumKoncerta": "2025-03-22",
+    "lokacijaKoncerta": "Nova Gorica",
+    "odabranaZona": "VIP_LOZA",
+    "vrstaUlaznice": "VIP",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/222/22266_marketing_banner_1522x682_1734094814.png?v=1734094814",
+    "urlInfo": "https://www.entrio.hr/event/ceca-u-novoj-gorici-22266",
+    "status": "PREUZETA",
+    "idKorisnika": 1,
+    "sifraUlaznice": "VIP_NG_001",
+    "izvodaciIds": [
+        1
+    ],
+    "oglasiIds": [
+        1
+    ]
 }`
 
 
