@@ -16,7 +16,7 @@
 | 0.4.1 | Dodani dijagrami razreda i njihovi opisi | Barišić | 15.11.2024. |
 | 1.0 | Dokumentacija upotpunjena za prvu predaju | Svi članovi projektnog tima | 15.11.2024. |
 | 1.0.1 | Umplementiran predložak dokumentacije za 2. ciklus | Laljak | 15.12.2024. |
-| | | | |
+| 1.0.2 | Slozen popis koristenih tehnologija i razloga za njihovo koristenje | Stipic | 8.1.2025 |
 | | | | |
 | | | | |
 | | | | |
