@@ -771,6 +771,263 @@ Resbody (JSON):
 <br/>
 <br/>
 
+### /api/transakcije/kreiraj (POST)
+
+Opis: Kreiranje nove transakcije
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+  "ulaznicaPonudaId": 41,
+  "ulaznicaOglasId": 1,
+  "oglasId": 1
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+    "idTransakcije": 3,
+    "idUlaznicaPonuda": 41,
+    "idUlaznicaOglas": 1,
+    "idKorisnikPonuda": 3,
+    "idKorisnikOglas": 1,
+    "statusTransakcije": "CEKA_POTVRDU",
+    "idOglas": 1,
+    "datumTransakcije": "2025-01-08T17:27:38.6087723"
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+### /api/transakcije/{id_transakcije}/odbij (PUT)
+
+Opis: Odbijanje ponude na transakciji
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+    "idTransakcije": 3,
+    "idUlaznicaPonuda": 41,
+    "idUlaznicaOglas": 1,
+    "idKorisnikPonuda": 3,
+    "idKorisnikOglas": 1,
+    "statusTransakcije": "ODBIJENA",
+    "idOglas": 1,
+    "datumTransakcije": "2025-01-08T17:27:38.6087723"
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+### /api/transakcije/{id_transakcije}/prihvati (PUT)
+
+Opis: Prihvaćanje ponude na transakciji
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+    "idTransakcije": 3,
+    "idUlaznicaPonuda": 41,
+    "idUlaznicaOglas": 1,
+    "idKorisnikPonuda": 3,
+    "idKorisnikOglas": 1,
+    "statusTransakcije": "PROVEDENA",
+    "idOglas": 1,
+    "datumTransakcije": "2025-01-08T17:27:38.6087723"
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+### /api/transakcije/izbrisi/{id_transakcije} (DELETE)
+
+Opis: Brisanje neke transakcije
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 204 OK, NO CONTENT:
+
+Resbody (JSON):
+`{
+}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+### api/preference/transakcije/za-potvrditi (GET)
+
+Opis: Dohvaća listu svih transakcija koje čekaju potvrdu od strane trenutno prijavljenog korisnika
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`[
+    {
+        "idTransakcije": 4,
+        "idUlaznicaPonuda": 41,
+        "idUlaznicaOglas": 1,
+        "idKorisnikPonuda": 3,
+        "idKorisnikOglas": 1,
+        "statusTransakcije": "CEKA_POTVRDU",
+        "idOglas": 1,
+        "datumTransakcije": "2025-01-08T17:43:33.74218"
+    }
+	...
+]`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+### api/preference/transakcije/poslane-ponude (GET)
+
+Opis: Dohvaća listu svih transakcija u kojima je trenutno prijavljeni korisnik napravio ponudu, a čeka se prihvaćanje ili odbijanje od drugog korisnika
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`[
+    {
+        "idTransakcije": 4,
+        "idUlaznicaPonuda": 41,
+        "idUlaznicaOglas": 1,
+        "idKorisnikPonuda": 3,
+        "idKorisnikOglas": 1,
+        "statusTransakcije": "CEKA_POTVRDU",
+        "idOglas": 1,
+        "datumTransakcije": "2025-01-08T17:43:33.74218"
+    }
+	...
+]`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
 ### /api/preference/oglasi/filter (POST)
 
 Opis: dohvaćanje oglasa koji odgovaraju filtru
@@ -974,42 +1231,6 @@ TO-DO
 ### /api/preference/transakcije/provedene (GET)
 
 Opis: Vracanje korisnikovih zavrsenih (povijesti) transakcija
-
-Reqhead (JSON): `{
-  "Authorization": Bearer ${accessToken},
-  "Content-Type": "application/json"
-}`
-
-Reqbody (JSON):
-`{}`
-
-<br/>
-
-Slučaj 1 = 200 OK:
-
-Resbody (JSON):
-`{
- TO-DO
-}`
-
-
-<br/>
-
-Slučaj 2 = 500 Internal Server Error:
-
-Resbody (JSON):
-`{
-TO-DO
-}`
-
-<br/>
-<br/>
-
-
-
-### /api/preference/transakcije/aktivne (GET)
-
-Opis: Vracanje korisnikovih aktivnih transakcija koje cekaju potvrdu
 
 Reqhead (JSON): `{
   "Authorization": Bearer ${accessToken},
