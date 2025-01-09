@@ -1464,6 +1464,38 @@ TO-DO
 <br/>
 <br/>
 
+### /api/preference/korisnici/izbrisi (DELETE)
+
+Opis: Brisanje korisničkog računa trenutno prijavljenog korisnika (brišu se i svi njegovi oglasi i transakcije,a preuzete ulaznice se vraćaju na nepreuzete)
+
+Reqhead (JSON): `{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 204 OK, NO CONTENT:
+
+Resbody (JSON):
+`{}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
 
 ### ...
 
