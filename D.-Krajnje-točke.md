@@ -1418,7 +1418,8 @@ Reqbody (JSON):
 `{
   "imeKorisnika": "Ivan",
   "prezimeKorisnika": null,
-  "brMobKorisnika": "123456789"
+  "brMobKorisnika": "123456789",
+  "prikazujObavijesti": true
 }`
 
 <br/>
@@ -1434,11 +1435,16 @@ Resbody (JSON):
     "brMobKorisnika": "123456789",
     "fotoKorisnika": "https://lh3.googleusercontent.com/a/ACg8ocI2s90K-_mML9Zw5llzX-fEz7a_Nnq8Csgg-djd_JEPGtUST50q=s96-c",
     "googleId": "107577287352299440903",
+    "prikazujObavijesti": false,
     "omiljeniIzvodaciIds": [],
-    "oglasiIds": [],
+    "oglasiIds": [
+        1,
+        2,
+        3
+    ],
     "omiljeniZanroviIds": [
         1,
-        2
+        2,
     ],
     "roleIds": [
         1
