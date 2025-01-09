@@ -1497,6 +1497,91 @@ TO-DO
 <br/>
 <br/>
 
+### api/preference/obavijesti (GET)
+
+Opis: Dohvaća listu svih korisnikovih obavijesti 
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`[
+    {
+        "idObavijesti": 2,
+        "zanrId": null,
+        "oglasId": 4,
+        "transakcijaId": 10,
+        "korisnikId": 5,
+        "obavijestType": "ODBIO"
+    },
+    {
+        "idObavijesti": 3,
+        "zanrId": 2,
+        "oglasId": 5,
+        "transakcijaId": null,
+        "korisnikId": 5,
+        "obavijestType": "OGLAS"
+    }
+]`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
+### api/obavijesti/izbrisi/{id} (GET)
+
+Opis: Brisanje obavijesti sa određenim id-jem
+
+Reqhead (JSON): `{
+"Authorization": Bearer ${accessToken},
+"Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{}`
+
+
+<br/>
+
+Slučaj 2 = 500 Internal Server Error:
+
+Resbody (JSON):
+`{
+TO-DO
+}`
+
+<br/>
+<br/>
+
+
 ### ...
 
 ...
