@@ -1419,7 +1419,7 @@ Reqbody (JSON):
   "imeKorisnika": "Ivan",
   "prezimeKorisnika": null,
   "brMobKorisnika": "123456789",
-  "prikazujObavijesti": true
+  "prikazujObavijesti": false
 }`
 
 <br/>
