@@ -11,8 +11,7 @@ Reqhead (JSON): `{
 
 Reqbody (JSON):
 `{
-    "imeIzvodaca": "John",
-    "prezimeIzvodaca": "Doe"
+    "pretraga": "John Doe"
 }`
 
 <br/>
