@@ -182,6 +182,18 @@ Prisutni svi članovi grupe
 - Zadani novi zadaci
 - Određen termin idućeg sastanka
 
+#### 10. sastanak grupe
+
+Datum: 11.1.2025.
+
+Prisutni svi članovi grupe
+
+- Dogovoren plan za prezentaciju
+- Demonstriran posao napravljen na frontendu
+- Kreiran plan prezentacije
+- Dogovoren idući termin sjednica
+- Podijeljen posao
+
 # Plan rada
 
 **Napomena: Plan rada se u punoj rezoluciji ne može prikazati na ovoj stranici. Za pregled slike u punoj rezulociji preporučamo opciju "Otvori sliku u novom prozoru" ("Open image in new tab").**
