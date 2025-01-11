@@ -210,14 +210,14 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Puštanje u pogon** |  |  |  |  | 22 |  |  |
 | **Dijagram stanja** |  |  |  | 2 |  |  |  |
 | **Dijagram aktivnosti** |  |  |  |  |  |  |  |
-| **Dijagram komponenti** |  |  |  |  |  |  |  |
-| **Ispitivanje programskog rješenja** |  | 1 | 1 |  | 1 | 1 | 1 |
+| **Dijagram komponenti** | 2 |  |  |  |  |  |  |
+| **Ispitivanje programskog rješenja** | 2.5 | 1 | 1 |  | 1 | 1 | 1 |
 | **Dijagram razmještaja** |  |  |  |  |  |  |  |
 | **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
 | **Popis tehnologija** |  |  |  |  |  |  |  |
 | **Dnevnik sastajanja i plan rada** | 0.5 | 0.5 |  | 1.5 |  |  | 5 |
 | **Zaključak i budući rad** |  |  |  | 0.5 |  |  | 2 |
-| **Istraživanje tehnologija** | 15 | 20 | 25 | 2 | 10 | 20 | 25 |
+| **Istraživanje tehnologija** | 18 | 20 | 25 | 2 | 10 | 20 | 25 |
 | - | - | - | - | - | - | - | - |
 | **Ukupno (1. ciklus)** | 39.5 | 58 | 86.5 | 67.5 | 61.5 | 52.5 | 58 |
 # Dijagrami pregleda promjena
