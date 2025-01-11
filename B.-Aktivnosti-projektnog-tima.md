@@ -202,18 +202,18 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Sekvencijski dijagrami** |  |  |  |  | 7 |  |  |
 | **Arhitektura i dizajn sustava** |  |  | 5 | 1.5 | 0.5 |  | 0,5 |
 | **Opis baze podataka** | 7.5 |  | 1 |  |  |  |  |
-| **Implementacija baze podataka** |  |  | 30 |  |  |  |  |
-| **Implementacija poslužiteljske strane** |  |  | 60 |  | 10 |  | 5 |
+| **Implementacija baze podataka** |  |  | 30 |  | 5 |  |  |
+| **Implementacija poslužiteljske strane** |  |  | 60 |  | 20 |  | 5 |
 | **Dizajniranje korisničkog sučelja** |  |  |  | 11 |  |  |  |
 | **Implementacija klijentske strane** |  | 25 |  |  |  | 20 | 7 |
 | **Dijagram razreda** | 6.5 |  |  |  |  |  |  |
-| **Puštanje u pogon** |  |  |  |  | 22 |  |  |
+| **Puštanje u pogon** |  |  |  |  | 30 |  |  |
 | **Dijagram stanja** |  |  |  | 2 |  |  |  |
 | **Dijagram aktivnosti** |  |  |  |  |  |  |  |
 | **Dijagram komponenti** | 2 |  |  |  |  |  |  |
 | **Ispitivanje programskog rješenja** | 2.5 | 1 | 1 |  | 1 | 1 | 1 |
 | **Dijagram razmještaja** |  |  |  |  |  |  |  |
-| **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
+| **Upute za puštanje u pogon** |  |  |  |  | 4 |  |  |
 | **Popis tehnologija** |  |  |  |  |  |  |  |
 | **Dnevnik sastajanja i plan rada** | 0.5 | 0.5 |  | 1.5 |  |  | 5 |
 | **Zaključak i budući rad** |  |  |  | 0.5 |  |  | 2 |
