@@ -19,7 +19,37 @@ Reqbody (JSON):
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`{}`
+`[{
+    "idOglasa": 90,
+    "status": "AKTIVAN",
+    "korisnikId": 12,
+    "ulaznicaId": 15,
+    "datumKoncerta": "2025-03-29",
+    "lokacijaKoncerta": "Zagreb, Arena Zagreb",
+    "odabranaZona": "GALERIJA",
+    "vrstaUlaznice": "STUDENT",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/192/19299_marketing_banner_1522x682_1729596298.png?v=1729596299",
+    "urlInfo": "https://www.entrio.hr/event/bijelo-dugme-turneja-dozivjeti-stotu-arena-zagreb-19299",
+    "statusUlaznice": "PREUZETA",
+    "sifraUlaznice": "STU_ZA_005",
+    "idKorisnika": 12,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": null,
+    "izvodaci": [
+        {
+            "idIzvodaca": 2,
+            "imeIzvodaca": "Bijelo",
+            "prezimeIzvodaca": "Dugme",
+            "starostIzvodaca": 60,
+            "zanrId": 2,
+            "fotoIzvodaca": "https://example.com/rock_image.jpg",
+            "korisniciKojiSlusajuIds": []
+        }
+    ]
+}
+...]`
 
 
 <br/>
@@ -73,6 +103,7 @@ TO-DO
 <br/>
 <br/>
 
+
 ### /api/oglasi/{id} (GET)
 
 Opis: dohvaćanje oglasa sa specificiranim id-jem
@@ -93,7 +124,34 @@ Slučaj 1 = 200 OK:
 
 Resbody (JSON):
 `{
-  TO-DO
+    "idOglasa": 90,
+    "status": "AKTIVAN",
+    "korisnikId": 12,
+    "ulaznicaId": 15,
+    "datumKoncerta": "2025-03-29",
+    "lokacijaKoncerta": "Zagreb, Arena Zagreb",
+    "odabranaZona": "GALERIJA",
+    "vrstaUlaznice": "STUDENT",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/192/19299_marketing_banner_1522x682_1729596298.png?v=1729596299",
+    "urlInfo": "https://www.entrio.hr/event/bijelo-dugme-turneja-dozivjeti-stotu-arena-zagreb-19299",
+    "statusUlaznice": "PREUZETA",
+    "sifraUlaznice": "STU_ZA_005",
+    "idKorisnika": 12,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": null,
+    "izvodaci": [
+        {
+            "idIzvodaca": 2,
+            "imeIzvodaca": "Bijelo",
+            "prezimeIzvodaca": "Dugme",
+            "starostIzvodaca": 60,
+            "zanrId": 2,
+            "fotoIzvodaca": "https://example.com/rock_image.jpg",
+            "korisniciKojiSlusajuIds": []
+        }
+    ]
 }`
 
 
@@ -108,9 +166,72 @@ Resbody (JSON):
 <br/>
 <br/>
 
-### /api/oglasi (GET)
 
-Opis: dohvaćanje svih oglasa
+### /api/oglasi/{id} (GET)
+
+Opis: dohvaćanje oglasa sa specificiranim id-jem
+
+Reqhead (JSON): 
+`{
+  "Authorization": Bearer ${accessToken},
+  "Content-Type": "application/json"
+}`
+
+Reqbody (JSON):
+`{
+}`
+
+<br/>
+
+Slučaj 1 = 200 OK:
+
+Resbody (JSON):
+`{
+    "idOglasa": 90,
+    "status": "AKTIVAN",
+    "korisnikId": 12,
+    "ulaznicaId": 15,
+    "datumKoncerta": "2025-03-29",
+    "lokacijaKoncerta": "Zagreb, Arena Zagreb",
+    "odabranaZona": "GALERIJA",
+    "vrstaUlaznice": "STUDENT",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/192/19299_marketing_banner_1522x682_1729596298.png?v=1729596299",
+    "urlInfo": "https://www.entrio.hr/event/bijelo-dugme-turneja-dozivjeti-stotu-arena-zagreb-19299",
+    "statusUlaznice": "PREUZETA",
+    "sifraUlaznice": "STU_ZA_005",
+    "idKorisnika": 12,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": null,
+    "izvodaci": [
+        {
+            "idIzvodaca": 2,
+            "imeIzvodaca": "Bijelo",
+            "prezimeIzvodaca": "Dugme",
+            "starostIzvodaca": 60,
+            "zanrId": 2,
+            "fotoIzvodaca": "https://example.com/rock_image.jpg",
+            "korisniciKojiSlusajuIds": []
+        }
+    ]
+}`
+
+
+<br/>
+
+Slučaj 2 = 404 NOT FOUND:
+
+Resbody (JSON):
+`{
+}`
+
+<br/>
+<br/>
+
+### /api/oglasi/list/random-max (GET)
+
+Opis: dohvaćanje u .env datoteci specificiranog broja nasumičnih oglasa
 
 Reqhead (JSON): `{
 TO-DO
@@ -126,9 +247,38 @@ TO-DO
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`{
-TO-DO
-}`
+`[{
+    "idOglasa": 90,
+    "status": "AKTIVAN",
+    "korisnikId": 12,
+    "ulaznicaId": 15,
+    "datumKoncerta": "2025-03-29",
+    "lokacijaKoncerta": "Zagreb, Arena Zagreb",
+    "odabranaZona": "GALERIJA",
+    "vrstaUlaznice": "STUDENT",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/192/19299_marketing_banner_1522x682_1729596298.png?v=1729596299",
+    "urlInfo": "https://www.entrio.hr/event/bijelo-dugme-turneja-dozivjeti-stotu-arena-zagreb-19299",
+    "statusUlaznice": "PREUZETA",
+    "sifraUlaznice": "STU_ZA_005",
+    "idKorisnika": 12,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": null,
+    "izvodaci": [
+        {
+            "idIzvodaca": 2,
+            "imeIzvodaca": "Bijelo",
+            "prezimeIzvodaca": "Dugme",
+            "starostIzvodaca": 60,
+            "zanrId": 2,
+            "fotoIzvodaca": "https://example.com/rock_image.jpg",
+            "korisniciKojiSlusajuIds": []
+        }
+    ]
+}...
+
+]`
 
 
 <br/>
@@ -139,6 +289,9 @@ Resbody (JSON):
 `{
 TO-DO
 }`
+
+<br/>
+<br/>
 
 <br/>
 <br/>
@@ -161,9 +314,38 @@ TO-DO
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`{
-TO-DO
-}`
+`[{
+    "idOglasa": 90,
+    "status": "AKTIVAN",
+    "korisnikId": 12,
+    "ulaznicaId": 15,
+    "datumKoncerta": "2025-03-29",
+    "lokacijaKoncerta": "Zagreb, Arena Zagreb",
+    "odabranaZona": "GALERIJA",
+    "vrstaUlaznice": "STUDENT",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/192/19299_marketing_banner_1522x682_1729596298.png?v=1729596299",
+    "urlInfo": "https://www.entrio.hr/event/bijelo-dugme-turneja-dozivjeti-stotu-arena-zagreb-19299",
+    "statusUlaznice": "PREUZETA",
+    "sifraUlaznice": "STU_ZA_005",
+    "idKorisnika": 12,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": null,
+    "izvodaci": [
+        {
+            "idIzvodaca": 2,
+            "imeIzvodaca": "Bijelo",
+            "prezimeIzvodaca": "Dugme",
+            "starostIzvodaca": 60,
+            "zanrId": 2,
+            "fotoIzvodaca": "https://example.com/rock_image.jpg",
+            "korisniciKojiSlusajuIds": []
+        }
+    ]
+}...
+
+]`
 
 
 <br/>
@@ -1185,9 +1367,36 @@ TO-DO
 Slučaj 1 = 200 OK:
 
 Resbody (JSON):
-`{
-TO-DO
-}`
+`[{
+    "idOglasa": 90,
+    "status": "AKTIVAN",
+    "korisnikId": 12,
+    "ulaznicaId": 15,
+    "datumKoncerta": "2025-03-29",
+    "lokacijaKoncerta": "Zagreb, Arena Zagreb",
+    "odabranaZona": "GALERIJA",
+    "vrstaUlaznice": "STUDENT",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/192/19299_marketing_banner_1522x682_1729596298.png?v=1729596299",
+    "urlInfo": "https://www.entrio.hr/event/bijelo-dugme-turneja-dozivjeti-stotu-arena-zagreb-19299",
+    "statusUlaznice": "PREUZETA",
+    "sifraUlaznice": "STU_ZA_005",
+    "idKorisnika": 12,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": null,
+    "izvodaci": [
+        {
+            "idIzvodaca": 2,
+            "imeIzvodaca": "Bijelo",
+            "prezimeIzvodaca": "Dugme",
+            "starostIzvodaca": 60,
+            "zanrId": 2,
+            "fotoIzvodaca": "https://example.com/rock_image.jpg",
+            "korisniciKojiSlusajuIds": []
+        }
+    ]
+}...]`
 
 
 <br/>
@@ -1201,6 +1410,7 @@ TO-DO
 
 <br/>
 <br/>
+
 
 
 ### /api/preference/ulaznice/preuzmi (POST)
@@ -1350,17 +1560,35 @@ Slučaj 1 = 200 OK:
 Resbody (JSON):
 `[
     {
-        "idOglasa": 6,
-        "status": "AKTIVAN",
-        "korisnikId": 9,
-        "ulaznicaId": 1
-    },
-    {
-        "idOglasa": 7,
-        "status": "AKTIVAN",
-        "korisnikId": 9,
-        "ulaznicaId": 2
-    }
+    "idOglasa": 90,
+    "status": "AKTIVAN",
+    "korisnikId": 12,
+    "ulaznicaId": 15,
+    "datumKoncerta": "2025-03-29",
+    "lokacijaKoncerta": "Zagreb, Arena Zagreb",
+    "odabranaZona": "GALERIJA",
+    "vrstaUlaznice": "STUDENT",
+    "urlSlika": "https://cdn.entr.io/images/events/campaigns/organizer_uploads/192/19299_marketing_banner_1522x682_1729596298.png?v=1729596299",
+    "urlInfo": "https://www.entrio.hr/event/bijelo-dugme-turneja-dozivjeti-stotu-arena-zagreb-19299",
+    "statusUlaznice": "PREUZETA",
+    "sifraUlaznice": "STU_ZA_005",
+    "idKorisnika": 12,
+    "imeKorisnika": "Ivan",
+    "prezimeKorisnika": "Kanjuh",
+    "emailKorisnika": "ivan.kanjuh6@gmail.com",
+    "brMobKorisnika": null,
+    "izvodaci": [
+        {
+            "idIzvodaca": 2,
+            "imeIzvodaca": "Bijelo",
+            "prezimeIzvodaca": "Dugme",
+            "starostIzvodaca": 60,
+            "zanrId": 2,
+            "fotoIzvodaca": "https://example.com/rock_image.jpg",
+            "korisniciKojiSlusajuIds": []
+        }
+    ]
+}
 ]`
 
 
