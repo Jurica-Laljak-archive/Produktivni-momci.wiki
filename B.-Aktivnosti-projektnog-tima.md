@@ -194,6 +194,22 @@ Prisutni svi članovi grupe
 - Dogovoren idući termin sjednica
 - Podijeljen posao
 
+#### 11. sastanak grupe
+
+Datum: 14.1.2025.
+
+Prisutni svi članovi grupe
+
+- 
+
+#### 7. konzultacije
+
+Datum: 14.1.2025.
+
+Prisutni svi članovi grupe
+
+- 
+
 # Plan rada
 
 **Napomena: Plan rada se u punoj rezoluciji ne može prikazati na ovoj stranici. Za pregled slike u punoj rezulociji preporučamo opciju "Otvori sliku u novom prozoru" ("Open image in new tab").**
