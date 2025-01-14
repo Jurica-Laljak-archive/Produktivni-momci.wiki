@@ -210,7 +210,10 @@ Datum: 14.1.2025.
 
 Prisutni svi članovi grupe
 
-- 
+- predstavljena alfa verzija aplikacije
+- određeni ciljevi buduvlćeg rad
+- objašnjen način ocjenivanja na kraju projekta
+
 
 # Plan rada
 
