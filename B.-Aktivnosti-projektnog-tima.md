@@ -200,7 +200,9 @@ Datum: 14.1.2025.
 
 Prisutni svi članovi grupe
 
-- 
+- dotjeran izgled oglasa
+- razrađen raspored prezentacije
+- predstavljen rad članova tima od prošle sjednice
 
 #### 7. konzultacije
 
