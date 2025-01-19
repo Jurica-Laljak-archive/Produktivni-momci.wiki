@@ -214,6 +214,14 @@ Prisutni svi članovi grupe
 - određeni ciljevi buduvlćeg rad
 - objašnjen način ocjenivanja na kraju projekta
 
+#### 12. sastanak grupe
+
+Datum: 19.1.2025.
+
+Prisutni svi članovi grupe
+
+- 
+
 
 # Plan rada
 
