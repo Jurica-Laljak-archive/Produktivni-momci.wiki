@@ -220,7 +220,10 @@ Datum: 19.1.2025.
 
 Prisutni svi članovi grupe
 
-- 
+- predstavljen centar za transakcije
+- predstavljeno incijalno testiranje komponenti
+- komentirano u vezi povijesti korisničkih transakcija i koša za smeće
+- dogovoren plan za posljednji tjedan rada
 
 
 # Plan rada
