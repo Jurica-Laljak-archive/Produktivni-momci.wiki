@@ -21,7 +21,7 @@
 | 1.0.3 | Napisane inicijalne upute za instalaciju i pustanje u pogon | Maček | 9.1.2025. |
 |1.0.4 | Zakljucak i buduci rad | Stipic | 13.1.2025. |
 |1.0.5 | Dijagram stanja i dijagram akcija | Stipic | 21.1.2025. |
-| | | | |
+|1.0.6 | Zakljucak i buduci rad izmjene | Stipic | 21.1.2025. |
 | | | | |
 | | | | |
 | | | | |
