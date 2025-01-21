@@ -225,6 +225,20 @@ Prisutni svi članovi grupe
 - komentirano u vezi povijesti korisničkih transakcija i koša za smeće
 - dogovoren plan za posljednji tjedan rada
 
+### 8. konzultacije
+
+Datum: 21.1.2025.
+
+Prisutni Barišić, Laljak
+
+- u dijagramu stanja treba dodat početak
+- u dijagramu aktivnosti treba izbacit stanja (npr. Poč. Stranica)
+- u dijagramu aktivnosti treba uklonit logiranje korisnik i dodat npr. krieranje oglasa u kojem se slanje obavijesti i dodavanje u bazu treba nacrtat u paralelil
+- unit testing popravit hiperveze
+- osigurat par ulaznica i da može se istestirat admin funkcionalnosti za određen korisnički račun u deployu
+- spotify i koš za smeće se ne će implementirat i u zaključak treba dodat da te funkcionalnosti nismo implementirali
+
+
 
 # Plan rada
 
