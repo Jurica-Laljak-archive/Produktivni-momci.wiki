@@ -225,7 +225,7 @@ Prisutni svi članovi grupe
 - komentirano u vezi povijesti korisničkih transakcija i koša za smeće
 - dogovoren plan za posljednji tjedan rada
 
-### 8. konzultacije
+#### 8. konzultacije
 
 Datum: 21.1.2025.
 
