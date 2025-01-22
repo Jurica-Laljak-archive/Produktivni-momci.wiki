@@ -251,19 +251,19 @@ Prisutni Barišić, Laljak
 U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog tima proveli u izgradnji određenih dijelova sustava.
 |  | **Roko Barišić** | **Dino Hodžić Tumpić** | **Ivan Kanjuh** | **Jurica Laljak** | **Andrija Maček** | **Filip Pogač** | **Ivan Stipic** |
 |---|---|---|---|---|---|---|---|
-| **Upravljanje projektom** | 9 | 18 | 9 | 63 | 9 | 18 | 15 |
+| **Upravljanje projektom** | 9 | 18 | 9 | 63.5 | 9 | 18 | 15 |
 | **Opis projektnog zadatka** |  |  |  | 4.5 |  |  | 4 |
 | **Funkcionalni zahtjevi** | 1 | 2 | 1 | 3.5 | 2 | 2 | 1 |
 | **Opis ostalih zahtjeva** |  | 0.5 | 0.5 | 0.5 |  | 0.5 |  |
 | **Dijagrami obrazaca uporabe** |  |  |  | 7 |  |  | 2 |
 | **Opis obrazaca uporabe** |  |  |  | 9 |  |  | 1 |
 | **Sekvencijski dijagrami** |  |  |  |  | 7 |  |  |
-| **Arhitektura i dizajn sustava** |  |  | 5 | 1.5 | 0.5 |  | 0,5 |
+| **Arhitektura i dizajn sustava** |  |  | 5 | 2 | 0.5 |  | 0,5 |
 | **Opis baze podataka** | 7.5 |  | 1 |  |  |  |  |
 | **Implementacija baze podataka** |  |  | 30 |  | 5 |  |  |
 | **Implementacija poslužiteljske strane** |  |  | 60 |  | 25 |  | 5 |
 | **Dizajniranje korisničkog sučelja** |  |  |  | 11 |  |  | 7 |
-| **Implementacija klijentske strane** |  | 50 |  | 14 | 10 | 45 | 15 |
+| **Implementacija klijentske strane** |  | 50 |  | 22 | 10 | 45 | 15 |
 | **Dijagram razreda** | 6.5 |  |  |  |  |  |  |
 | **Puštanje u pogon** |  |  |  |  | 30 |  |  |
 | **Dijagram stanja** |  |  |  | 2 |  |  |  |
