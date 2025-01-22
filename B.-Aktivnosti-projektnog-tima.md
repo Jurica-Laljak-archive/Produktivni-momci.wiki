@@ -368,6 +368,11 @@ Pisanje testova koji obuhvaćaju različite scenarije korištenja aplikacije.
 Provođenje ispitivanja aplikacije tijekom razvoja.
 Korištenje automatiziranih alata za testiranje(Selenium) kako bi se ubrzali procesi i osigurala konzistentnost testiranja.
 
+### Integriranje javne usluge za vremensku prognozu
+
+Izazov: Integracija vanjskih API-ja, poput javnih usluga za vremensku prognozu, može biti izazovna zbog nekompatibilnosti s postojećim sustavom, promjena u API-ju ili ograničenja pristupa podacima.
+
+Rješenja:Odabir odgovarajuće API usluge koja nudi pouzdane i ažurirane podatke. Testiranje i validacija integracije kako bi se osigurao ispravan prijenos podataka s vanjskog servisa u aplikaciju.Obrada i formatiranje podataka s API-ja prema potrebama aplikacije (npr. pretvaranje vremena u lokalne vremenske zone, filtriranje nepotrebnih informacija).
 
 ### Motivacija tima 
 Pad motivacije članova tima može se dogoditi zbog suočavanja s izazovima i neočekivanim poteškoćama.
