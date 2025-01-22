@@ -358,7 +358,7 @@ Rješenja: optimizacija postojećih rješenja na backendu radi bržeg dohvaćanj
 
 Rješenja: dorada dijelova backend i frontend dijelova zaduženih za pretragu oglasa kako bi pretraga bila potpuno ispravna i funkcionalna 
 
-Rješenja: optimizacija postojećih rješenja na backendu radi bržeg dohvaćanje generiranih oglasa i prikaza rezultata pretraživanja.
+
 
 ### Motivacija tima 
 Pad motivacije članova tima može se dogoditi zbog suočavanja s izazovima i neočekivanim poteškoćama.
