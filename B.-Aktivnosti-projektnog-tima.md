@@ -358,6 +358,15 @@ Rješenja: optimizacija postojećih rješenja na backendu radi bržeg dohvaćanj
 
 Rješenja: dorada dijelova backend i frontend dijelova zaduženih za pretragu oglasa kako bi pretraga bila potpuno ispravna i funkcionalna 
 
+### Ispitivanje programske potpore
+
+Izazov: Osiguranje ispravnosti i funkcionalnosti aplikacije kroz temeljito testiranje. Nedovoljno testiranje može dovesti do neprepoznatih grešaka koje utječu na korisničko iskustvo i stabilnost aplikacije.
+
+Rješenja:
+Definiranje ispitnih slučajeva koji pokrivaju sve ključne funkcionalnosti aplikacije.
+Pisanje testova koji obuhvaćaju različite scenarije korištenja aplikacije.
+Provođenje ispitivanja aplikacije tijekom razvoja.
+Korištenje automatiziranih alata za testiranje(Selenium) kako bi se ubrzali procesi i osigurala konzistentnost testiranja.
 
 
 ### Motivacija tima 
