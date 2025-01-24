@@ -18,11 +18,11 @@
 |1.0.0 | Gantogram | Stipic | 20.11.2024.|
 | 1.0.1 | Umplementiran predložak dokumentacije za 2. ciklus | Laljak | 15.12.2024. |
 | 1.0.2 | Slozen popis koristenih tehnologija i razloga za njihovo koristenje | Stipic | 8.1.2025. |
-| 1.0.3 | Napisane inicijalne upute za instalaciju i pustanje u pogon | Maček | 9.1.2025. |
+| 1.0.3 | Napisane inicijalne upute za instalaciju i puštanje u pogon | Maček | 9.1.2025. |
 |1.0.4 | Zakljucak i buduci rad | Stipic | 13.1.2025. |
 |1.0.5 | Dijagram stanja i dijagram akcija | Stipic | 21.1.2025. |
 |1.0.6 | Zakljucak i buduci rad izmjene | Stipic | 21.1.2025. |
-| | | | |
+| 1.0.7 | Dovršene upute za instalaciju i puštanje u pogon | Maček | 24.1.2025. |
 | | | | |
 | | | | |
 | | | | |
