@@ -286,51 +286,39 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 ## Pregled promjena za Barišić
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/rokobarisic's%20Commits.png|Pregled promjena za Barišić]]
-
-<br/>
+![rokobarisic's Commits(1)](https://github.com/user-attachments/assets/5caead59-83c6-4a63-9071-4b227e2ecd4f)
 
 ## Pregled promjena za Hodžić-Tumpić
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/Dino-HodzicTumpic's%20Commits.png|Pregled promjena za Hodžić-Tumpić]]
-
-<br/>
+![Dino-HodzicTumpic's Commits(1)](https://github.com/user-attachments/assets/7ae03ed6-9618-4267-8a34-aa3c41f9612c)
 
 ## Pregled promjena za Kanjuh
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/IvanKanjuh's%20Commits.png|Pregled promjena za Kanjuh]]
-
-<br/>
+![IvanKanjuh's Commits(1)](https://github.com/user-attachments/assets/6752291b-f7d2-4374-a8ea-5a497b71732f)
 
 ## Pregled promjena za Laljak
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/Jurica-Laljak's%20Commits.png|Pregled promjena za Laljak]]
+![Jurica-Laljak's Commits(1)](https://github.com/user-attachments/assets/a79bcb1c-0f88-40b9-af31-30ddbe2557b3)
 
-<br/>
 
 ## Pregled promjena za Maček
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/Andrija44's%20Commits.png|Pregled promjena za Maček]]
+![Andrija44's Commits(1)](https://github.com/user-attachments/assets/1f548070-f5bf-485e-acc1-155f14565740)
 
-<br/>
 
 ## Pregled promjena za Pogač
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/Filip-Pogac's%20Commits.png|Pregled promjena za Pogač]]
-
-<br/>
+![Filip-Pogac's Commits(1)](https://github.com/user-attachments/assets/622b6a24-b462-4450-89ef-18f7bb1e25a9)
 
 ## Pregled promjena za Stipić
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/Ivan-Stipic's%20Commits.png|Pregled promjena za Stipić]]
+![Ivan-Stipic's Commits(1)](https://github.com/user-attachments/assets/23be01bb-a194-4913-bdff-f1f6fbfcc0db)
 
-<br/>
 
 ## Ukupan pregled promjena
 
-[[https://github.com/Jurica-Laljak/Produktivni-momci/blob/main/Dokumentacija/Dijagrami%20pregleda%20promjena/Commits%20over%20time.png|Ukupan pregled promjena]]
+![Commits over time(1)](https://github.com/user-attachments/assets/ec1e724e-0a1d-4ff7-9b3a-5ff8b6213ef3)
 
-<br/>
 
 # Ključni izazovi i rješenja
 
