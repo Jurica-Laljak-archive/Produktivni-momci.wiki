@@ -26,4 +26,4 @@
 | 1.0.9 | Dovršeno dokumentiranje ispitivanja komponenti | Barišić | 23.1.2025. |
 | 1.0.10 | Ažuriran dijagram i opis baze podataka | Barišić | 23.1.2025. |
 | 1.0.11 | Dovršene upute za instalaciju i puštanje u pogon | Maček | 24.1.2025. |
-| | | | |
+| 2.0 | Dokumentacija upotpunjena za završnu predaju | Laljak | 24.1.2025. |
