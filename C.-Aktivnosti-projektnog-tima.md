@@ -261,15 +261,15 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Arhitektura i dizajn sustava** |  |  | 5 | 2 | 0.5 |  | 0,5 |
 | **Opis baze podataka** | 10 |  | 1 |  |  |  |  |
 | **Implementacija baze podataka** |  |  | 30 |  | 5 |  |  |
-| **Implementacija poslužiteljske strane** |  |  | 65 |  | 30 |  | 5 |
+| **Implementacija poslužiteljske strane** |  |  | 65 |  | 35 |  | 5 |
 | **Dizajniranje korisničkog sučelja** |  |  |  | 11 |  |  | 7 |
-| **Implementacija klijentske strane** |  | 60 |  | 22 | 30 | 60 | 30 |
+| **Implementacija klijentske strane** |  | 60 |  | 22 | 40 | 60 | 30 |
 | **Dijagram razreda** | 8 |  |  |  |  |  |  |
 | **Puštanje u pogon** |  |  |  |  | 30 |  |  |
 | **Dijagram stanja** |  |  |  | 2 |  |  | 15 |
 | **Dijagram aktivnosti** |  |  |  |  |  |  | 15 |
 | **Dijagram komponenti** | 3.5 |  |  |  |  |  |  |
-| **Ispitivanje programskog rješenja** | 7.5 | 1 | 1 |  | 1 | 1 | 3 |
+| **Ispitivanje programskog rješenja** | 7.5 | 1 | 1 |  | 10 | 1 | 3 |
 | **Dijagram razmještaja** |  |  |  |  |  | 4 |  |
 | **Upute za puštanje u pogon** |  |  |  |  | 4 |  |  |
 | **Popis tehnologija** |  |  |  |  |  |  | 7 |
