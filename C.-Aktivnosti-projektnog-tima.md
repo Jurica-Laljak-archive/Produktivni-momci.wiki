@@ -276,9 +276,12 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 | **Dnevnik sastajanja i plan rada** | 0.5 | 0.5 |  | 2 |  |  | 5 |
 | **Zaključak i budući rad** |  |  |  | 0.5 |  |  | 4 |
 | **Istraživanje tehnologija** | 20 | 20 | 25 | 2 | 10 | 20 | 35 |
-| **Prezentacija** |  | | | 1.5 |  |  | 4 |
+| **Prezentacija** |  |  |  | 1.5 |  |  | 4 |
 | - | - | - | - | - | - | - | - |
 | **Ukupno (1. ciklus)** | 39.5 | 58 | 86.5 | 67.5 | 61.5 | 52.5 | 58 |
+| **Ukupno (2. ciklus)** | 21 | 44 | 62 | 70 | 88 | 53 | 90.5 |
+| **Ukupno** | 60.5 | 102 | 148.5 | 137.5 | 149.5 | 105.5 | 148.5 |
+
 # Dijagrami pregleda promjena
 
 ## Pregled promjena za Barišić
