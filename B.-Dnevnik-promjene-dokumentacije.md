@@ -22,5 +22,8 @@
 |1.0.5 | Zakljucak i buduci rad | Stipic | 13.1.2025. |
 |1.0.6 | Dijagram stanja i dijagram akcija | Stipic | 21.1.2025. |
 |1.0.7 | Zakljucak i buduci rad izmjene | Stipic | 21.1.2025. |
-| 1.0.8 | Dovršene upute za instalaciju i puštanje u pogon | Maček | 24.1.2025. |
+| 1.0.8 | Dodan dijagram komponenti | Barišić | 21.1.2025. |
+| 1.0.9 | Dovršeno dokumentiranje ispitivanja komponenti | Barišić | 23.1.2025. |
+| 1.0.10 | Ažuriran dijagram i opis baze podataka | Barišić | 23.1.2025. |
+| 1.0.11 | Dovršene upute za instalaciju i puštanje u pogon | Maček | 24.1.2025. |
 | | | | |
